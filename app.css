@@ -365,3 +365,4 @@ button.pill:hover{border-color:var(--ui-text)}
   .modo .sp{flex-basis:100%;height:0}
   .modo .btn{padding:3px 6px}
 }
+#ficha:focus,#ficha:focus-visible{outline:0}
