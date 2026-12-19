@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T23:29:56Z",
+ "generado": "2026-12-19T23:36:26Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "issues": [
   {
@@ -15,10 +15,10 @@
    "number": 2,
    "title": "[Tarjeta] Orden del día · Sesión 1 (plantilla)",
    "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Resumen\n\nPlantilla para rellenar. Sin contenido del curso TEC hasta que se decida el programa: duplica esta tarjeta para cada sesión.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n#### 00:00 · Bienvenida y objetivo de la sesión\nQué se va a ver y qué se llevan al terminar. Una frase.\n\n#### 00:00 · Demostración en vivo\nLa herramienta o el flujo del día, con su paso a paso. Adjunta aquí las capturas.\n\n#### 00:00 · Ejercicio guiado\nQué hacen los estudiantes y cuánto tiempo tienen.\n\n#### 00:00 · Cierre y entregable\nQué entregan, cuándo y a quién.\n\n#### 00:00 · Hablar de MIAWS\nUn minuto sobre el programa. Datos solo del Source of Truth.\n\n\n### Entregables\n\n- Entregable de la sesión (por definir)\n",
-   "state": "open",
+   "state": "closed",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/2",
    "comments": 0,
-   "updated_at": "2026-12-19T22:18:19Z"
+   "updated_at": "2026-12-19T23:36:24Z"
   },
   {
    "number": 3,
@@ -32,11 +32,11 @@
   {
    "number": 4,
    "title": "[Tarjeta] Entrega final",
-   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\n22 de enero 2027 (provisional)\n\n### Resumen\n\nEntrega final del curso. Fecha provisional: se confirma con el TEC.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Por definir con el TEC\n",
+   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\n22 de enero 2027 (provisional)\n\n### Inicio\n\n2027-01-22\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n_No response_\n\n### Resumen\n\nEntrega final del curso. Fecha provisional: se confirma con el TEC.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n- Por definir con el TEC\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/4",
    "comments": 0,
-   "updated_at": "2026-12-19T22:18:21Z"
+   "updated_at": "2026-12-19T23:36:13Z"
   },
   {
    "number": 5,
@@ -127,6 +127,51 @@
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/14",
    "comments": 0,
    "updated_at": "2026-12-19T22:28:37Z"
+  },
+  {
+   "number": 15,
+   "title": "[Tarjeta] Bienvenida y objetivo de la sesión",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Inicio\n\n_No response_\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n1\n\n### Resumen\n\nQué se va a ver y qué se llevan al terminar. Una frase.\n\nPlantilla: se rellena cuando se decida el programa.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/15",
+   "comments": 0,
+   "updated_at": "2026-12-19T23:36:16Z"
+  },
+  {
+   "number": 16,
+   "title": "[Tarjeta] Demostración en vivo",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Inicio\n\n_No response_\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n2\n\n### Resumen\n\nLa herramienta o el flujo del día, con su paso a paso. Adjunta aquí las capturas.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/16",
+   "comments": 0,
+   "updated_at": "2026-12-19T23:36:17Z"
+  },
+  {
+   "number": 17,
+   "title": "[Tarjeta] Ejercicio guiado",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Inicio\n\n_No response_\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n3\n\n### Resumen\n\nQué hacen los estudiantes y cuánto tiempo tienen.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/17",
+   "comments": 0,
+   "updated_at": "2026-12-19T23:36:18Z"
+  },
+  {
+   "number": 18,
+   "title": "[Tarjeta] Cierre y entregable",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Inicio\n\n_No response_\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n4\n\n### Resumen\n\nQué entregan, cuándo y a quién.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/18",
+   "comments": 0,
+   "updated_at": "2026-12-19T23:36:20Z"
+  },
+  {
+   "number": 19,
+   "title": "[Tarjeta] Hablar de MIAWS",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Inicio\n\n_No response_\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n5\n\n### Resumen\n\nUn minuto sobre el programa. Datos solo del Source of Truth.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/19",
+   "comments": 0,
+   "updated_at": "2026-12-19T23:36:22Z"
   }
  ]
 }
