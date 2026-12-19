@@ -3,7 +3,7 @@
 import subprocess
 REPO = "miawuniversal/tec-miaws-tablero"
 P = {"F00": "investigaciones", "F01": "edificio_3d_agentes", "F02": "herramientas_territorio", "F03": "captura_nube", "F04": "typology_bench",
-     "F05": "puentes_termicos", "F06": "renders_foto", "F07": "swarm_normativa", "F08": "datos", "F09": "planta_os"}
+     "F05": "puentes_termicos", "F06": "renders_foto", "F07": "swarm_normativa", "F08": "mosaico_vistas", "F09": "planta_os"}
 for i, (k, n) in enumerate(P.items()):
     num = 5 + i
     body = subprocess.check_output(["gh", "issue", "view", str(num), "-R", REPO, "--json", "body", "-q", ".body"], text=True, encoding="utf-8")
