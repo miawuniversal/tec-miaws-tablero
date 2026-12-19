@@ -278,7 +278,7 @@ function vistaTablero() {
     const info = S.agrupar === "sesion" && v !== "Sin sesión" ? sesionInfo(v, cs) : null;
     const esHoy = info && info.dia === hoyD;
     const hechas = cs.filter(c => c.estado === "Listo para sesión" || c.estado === "Entregado").length;
-    const min = S.min.has(S.agrupar + ":" + v);
+    const k0 = S.agrupar + ":" + v, min = S.min.has(k0) || (!puedeEditar() && !cs.length && !(S.abiertas || new Set()).has(k0));
     const sub = info ? (info.dia ? diaCorto(info.dia) + (info.hora ? " · " + info.hora : "") + " · " : "Sin fecha · ") + (cs.length ? cs.length + (cs.length === 1 ? " paso" : " pasos") : "sin pasos") : S.agrupar === "sesion" ? "Módulos, entregas y material" : S.agrupar === "modulo" && v !== "Transversal" ? "Módulo " + v : "";
     const list = h("section", { class: "list" + (esHoy ? " hoy" : "") + (min ? " min" : ""), "data-grupo": v, "aria-label": g.titulo(v), onclick: min ? () => plegar(v) : null },
       h("header", { class: "lh" },
@@ -296,7 +296,7 @@ function vistaTablero() {
   if (hoyCol && !S._yaHoy) { S._yaHoy = true; requestAnimationFrame(() => hoyCol.scrollIntoView({ inline: "start", block: "nearest" })); }
   return h("div", { style: "display:contents" }, bar, board);
 }
-function plegar(v) { const k = S.agrupar + ":" + v; S.min.has(k) ? S.min.delete(k) : S.min.add(k); ls.set("min", [...S.min]); render(); }
+function plegar(v) { const k = S.agrupar + ":" + v; S.abiertas = S.abiertas || new Set(); if (S.min.has(k)) S.min.delete(k); else if (!puedeEditar() && $$(".list.min").some(l => l.dataset.grupo === v)) S.abiertas.has(k) ? S.abiertas.delete(k) : S.abiertas.add(k); else S.min.add(k); ls.set("min", [...S.min]); render(); }
 function badgeFecha(c) {
   if (!c.inicio && !c.fecha) return null;
   if (!c.inicio && c.tipo !== "Hito") return null;
