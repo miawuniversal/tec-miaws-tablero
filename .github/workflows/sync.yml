@@ -21,5 +21,17 @@ jobs:
       - run: |
           git config user.name "tablero-sync"
           git config user.email "tablero-sync@users.noreply.github.com"
-          git add data/cards.json
-          git diff --cached --quiet || (git commit -m "Sincroniza tarjetas" && git pull --rebase origin main && git push)
+          # Si otro commit llega a la vez, se rehace cards.json sobre lo último de main.
+          for intento in 1 2 3; do
+            git add data/cards.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Sincroniza tarjetas"
+            git push && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 sync.py
+            sleep 5
+          done
+          exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
