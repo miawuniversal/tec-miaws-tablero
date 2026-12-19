@@ -50,7 +50,7 @@ for it in issues:
     m = re.match(r"(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?", s.get("Inicio", ""))
     if not m: continue
     titulo = re.sub(r"^\[Tarjeta\]\s*", "", it["title"])
-    if s.get("Sesión", "").startswith("S"): titulo = "Sesión " + s["Sesión"][1:] + " · " + titulo
+    if re.fullmatch(r"S\d", s.get("Sesión", "")): titulo = "Sesión " + s["Sesión"][1:] + " · " + titulo
     if "provisional" in s.get("Fecha", "").lower(): titulo += " (provisional)"
     y, mo, d = int(m[1]), int(m[2]), int(m[3])
     lineas = ["BEGIN:VEVENT", f"UID:tarjeta-{it['number']}@tec-miaws-tablero", f"DTSTAMP:{sello}"]
