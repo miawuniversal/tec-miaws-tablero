@@ -1,12 +1,12 @@
 name: Tarjeta del tablero
-description: Una sesión, un paso a paso, un entregable o un hito
+description: "Un paso de una sesión, un material o un hito (entrega). Más cómodo desde el propio tablero: botón Editar."
 title: "[Tarjeta] "
 body:
   - type: dropdown
     id: tipo
     attributes:
       label: Tipo
-      options: [Tarjeta, Orden del día, Hito]
+      options: [Tarjeta, Hito]
     validations: {required: true}
   - type: dropdown
     id: modulo
@@ -35,6 +35,21 @@ body:
     attributes:
       label: Fecha
       description: Si es provisional, escríbelo (provisional).
+  - type: input
+    id: inicio
+    attributes:
+      label: Inicio
+      description: "Fecha y hora en Madrid: 2027-01-15 10:00. Solo la fecha para una entrega: 2027-01-22."
+  - type: input
+    id: duracion
+    attributes:
+      label: Duración
+      description: En minutos. Por ejemplo 90.
+  - type: input
+    id: visible
+    attributes:
+      label: Visible desde
+      description: "Opcional. Los alumnos no la ven hasta ese día: 2027-01-14."
   - type: textarea
     id: resumen
     attributes:
@@ -55,3 +70,13 @@ body:
     attributes:
       label: Entregables
       description: Una línea por entregable, con un guion delante.
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      description: "Una línea por elemento: - [ ] Instalar el plugin"
+  - type: textarea
+    id: adjuntos
+    attributes:
+      label: Adjuntos
+      description: Arrastra aquí archivos (PDF, modelos, capturas).

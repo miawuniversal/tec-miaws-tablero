@@ -21,9 +21,9 @@ jobs:
       - run: |
           git config user.name "tablero-sync"
           git config user.email "tablero-sync@users.noreply.github.com"
-          # Si otro commit llega a la vez, se rehace cards.json sobre lo último de main.
+          # Si otro commit llega a la vez, se rehacen los datos sobre lo último de main.
           for intento in 1 2 3; do
-            git add data/cards.json
+            git add data/issues.json data/calendario.ics
             git diff --cached --quiet && exit 0
             git commit -q -m "Sincroniza tarjetas"
             git push && exit 0
