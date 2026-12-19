@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T22:18:44Z",
+ "generado": "2026-12-19T22:28:38Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "cards": [
   {
@@ -18,9 +18,7 @@
     {
      "titulo": "1. Fija el caso",
      "texto": "Misma luz y misma carga, nueve formas de resolverla. Se eligen apoyo, acero y canto de la cercha antes de mirar nada.",
-     "imgs": [
-      "img/modelo_01_typology_bench.jpg"
-     ]
+     "imgs": []
     },
     {
      "titulo": "2. Lee el resultado, no solo el dibujo",
@@ -160,12 +158,12 @@
    "responsable": "Manuel Montoro",
    "fecha": "",
    "resumen": "Mindset, montaje del entorno de IA y primeros agentes y flujos de trabajo. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F00_investigaciones.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:22Z"
+   "actualizada": "2026-12-19T22:28:22Z"
   },
   {
    "numero": 6,
@@ -178,12 +176,12 @@
    "responsable": "Antía Fernández",
    "fecha": "",
    "resumen": "Funcionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional; adquisición, integración y verificación de datos heterogéneos; modelo semántico del proyecto (grafo de conocimiento) y pipelines reproducibles. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F01_edificio_3d_agentes.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:23Z"
+   "actualizada": "2026-12-19T22:28:24Z"
   },
   {
    "numero": 7,
@@ -196,12 +194,12 @@
    "responsable": "Melanie Waidler",
    "fecha": "",
    "resumen": "Pipelines automatizados de análisis de sitio sobre datos públicos (Catastro, IGN, Copernicus, OpenStreetMap) orquestados con IA; informe interpretativo generado con modelos de lenguaje y verificado; modelo 3D de contexto integrado en el entorno de diseño. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F02_herramientas_territorio.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:24Z"
+   "actualizada": "2026-12-19T22:28:26Z"
   },
   {
    "numero": 8,
@@ -214,12 +212,12 @@
    "responsable": "Federico Luis del Blanco García",
    "fecha": "",
    "resumen": "Modelado y articulación de formas y espacios complejos con asistencia de IA: modelado procedural, fundamentos matemáticos de la geometría computacional y generación de variaciones en los subsistemas del proyecto mediante scripts generados por IA; conexión de los modelos de IA con el entorno de modelado mediante protocolos como MCP; captura del espacio real mediante renderizado neuronal (NeRF, Gaussian Splatting) como punto de partida del modelo. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F03_captura_nube.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:25Z"
+   "actualizada": "2026-12-19T22:28:28Z"
   },
   {
    "numero": 9,
@@ -232,12 +230,12 @@
    "responsable": "Carlos Chacón Pérez",
    "fecha": "",
    "resumen": "Formulación del problema como sistema de reglas; exploración del espacio de soluciones con métricas comparativas (clustering, reducción de dimensionalidad, frentes de Pareto, optimización multiobjetivo); generación y depuración de sistemas asistida por IA; validación del sistema elegido frente a restricciones de producción. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F04_typology_bench.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:26Z"
+   "actualizada": "2026-12-19T22:28:29Z"
   },
   {
    "numero": 10,
@@ -250,12 +248,12 @@
    "responsable": "José Ignacio Kempff Seleme",
    "fecha": "",
    "resumen": "Validación a dos fidelidades (motor validado frente a modelo sustituto) con el error cuantificado, aplicada a la simulación ambiental, bioclimática y estructural; muestreo del espacio de diseño, análisis de sensibilidad y optimización; entrenamiento de un modelo sustituto con redes neuronales y límites de su uso; evidencia de desempeño frente a indicadores urbanos. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F05_puentes_termicos.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:27Z"
+   "actualizada": "2026-12-19T22:28:31Z"
   },
   {
    "numero": 11,
@@ -268,12 +266,12 @@
    "responsable": "Manuel Álvarez-Monteserín Lahoz",
    "fecha": "",
    "resumen": "Flujos de proyecto híbridos que integran medios analógicos, digitales y modelos generativos de IA como instrumento de exploración del espacio de diseño (collage, materialidad y atmósfera, entornos 3D inmersivos e interactivos como herramienta de decisión); construcción de una metodología de proyecto propia, manteniendo autoría y criterio. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F06_renders_foto.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:28Z"
+   "actualizada": "2026-12-19T22:28:32Z"
   },
   {
    "numero": 12,
@@ -286,12 +284,12 @@
    "responsable": "Antonio Canero Santiesteban",
    "fecha": "",
    "resumen": "La documentación como problema de datos: extracción de entidades del modelo de información, especificaciones automatizadas, verificación de cumplimiento normativo mediante recuperación aumentada (RAG), mediciones y consulta conversacional del modelo. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F07_swarm_normativa.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:29Z"
+   "actualizada": "2026-12-19T22:28:34Z"
   },
   {
    "numero": 13,
@@ -304,12 +302,12 @@
    "responsable": "Iago Romero Ogando",
    "fecha": "",
    "resumen": "Los datos del proyecto como argumento de diseño: cruce de fuentes asistido por IA con verificación y trazabilidad; campos de simulación en su contexto; poblaciones de alternativas mediante embeddings y reducción de dimensionalidad; atlas interactivo del proyecto. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F08_datos.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:31Z"
+   "actualizada": "2026-12-19T22:28:35Z"
   },
   {
    "numero": 14,
@@ -322,12 +320,12 @@
    "responsable": "Carlos Chacón Pérez",
    "fecha": "",
    "resumen": "Integración de flujos agénticos sobre una base de conocimiento personal (bases vectoriales, embeddings, espacio latente); crítica mediada por IA y evaluación cuantitativa; proyecto final defendido en sesión pública. Qué se cubre en el curso TEC: por decidir.",
-   "portada": null,
+   "portada": "img/portada_F09_planta_os.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:32Z"
+   "actualizada": "2026-12-19T22:28:37Z"
   }
  ]
 }
