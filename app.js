@@ -76,7 +76,7 @@ function enMexico(s) {
   return new Intl.DateTimeFormat("es-ES", { timeZone: ZONA2, weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(utcDe(s)));
 }
 const finDe = c => { const f = fd(c.inicio); if (!f || f.min == null) return ""; const m = f.min + (c.dur || 60); return p2(Math.floor(m / 60) % 24) + ":" + p2(m % 60); };
-const iniciales = s => (s || "").split(/[\/,]/)[0].trim().split(/\s+/).filter(w => w.length > 2 || /^[A-ZÁÉÍÓÚ]/.test(w)).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+const iniciales = s => /^(por|sin) asignar/i.test((s || "").trim()) ? "" : (s || "").split(/[\/,]/)[0].trim().split(/\s+/).filter(w => w.length > 2 || /^[A-ZÁÉÍÓÚ]/.test(w)).slice(0, 2).map(w => w[0]).join("").toUpperCase();
 const esImagen = u => /\.(jpe?g|png|gif|webp|avif|svg)(\?|$)/i.test(u) || /user-attachments\/assets|^data:image/.test(u);
 function src(u) {
   if (!u) return "";
@@ -279,16 +279,16 @@ function vistaTablero() {
     const esHoy = info && info.dia === hoyD;
     const hechas = cs.filter(c => c.estado === "Listo para sesión" || c.estado === "Entregado").length;
     const min = S.min.has(S.agrupar + ":" + v);
-    const sub = info ? (info.dia ? diaCorto(info.dia) + (info.hora ? " · " + info.hora : "") + " · " : "Sin fecha · ") + (cs.length ? cs.length + (cs.length === 1 ? " paso" : " pasos") : "sin pasos") : cs.length + (cs.length === 1 ? " tarjeta" : " tarjetas");
+    const sub = info ? (info.dia ? diaCorto(info.dia) + (info.hora ? " · " + info.hora : "") + " · " : "Sin fecha · ") + (cs.length ? cs.length + (cs.length === 1 ? " paso" : " pasos") : "sin pasos") : S.agrupar === "sesion" ? "Módulos, entregas y material" : S.agrupar === "modulo" && v !== "Transversal" ? "Módulo " + v : "";
     const list = h("section", { class: "list" + (esHoy ? " hoy" : "") + (min ? " min" : ""), "data-grupo": v, "aria-label": g.titulo(v), onclick: min ? () => plegar(v) : null },
       h("header", { class: "lh" },
         h("h2", null, glifo(S.agrupar === "modulo" ? v : null), g.titulo(v), h("span", { class: "cnt" }, cs.length), esHoy ? h("span", { class: "tag-hoy" }, "HOY") : null),
-        h("small", null, sub),
+        sub ? h("small", null, sub) : null,
         h("button", { class: "lm", title: min ? "Desplegar lista" : "Plegar lista", "aria-label": min ? "Desplegar lista" : "Plegar lista", onclick: e => { e.stopPropagation(); plegar(v); } }, min ? "›" : "‹"),
         cs.length ? h("div", { class: "prog", title: hechas + " de " + cs.length + " listas" }, h("i", { style: `width:${Math.round(100 * hechas / cs.length)}%` })) : null),
       h("div", { class: "cards", "data-drop": v },
         cs.map((c, i) => tarjeta(c, S.agrupar === "sesion" && v !== "Sin sesión" ? i + 1 : 0)),
-        !cs.length ? h("div", { class: "vacia" }, puedeEditar() ? "Suelta aquí una tarjeta o crea la primera" : S.agrupar === "sesion" && v !== "Sin sesión" ? "Los pasos de esta sesión aparecen cuando el equipo los prepare" : "Vacía") : null),
+        !cs.length ? h("div", { class: "vacia" }, puedeEditar() ? "Suelta aquí una tarjeta o crea la primera" : S.agrupar === "sesion" && v !== "Sin sesión" ? "Se prepara pronto" : "Vacía") : null),
       puedeEditar() ? h("footer", { class: "lf" }, h("button", { class: "add", onclick: () => abrirCompositor(v) }, "+ Añadir tarjeta")) : null);
     if (esHoy) hoyCol = list;
     board.append(list);
@@ -299,6 +299,7 @@ function vistaTablero() {
 function plegar(v) { const k = S.agrupar + ":" + v; S.min.has(k) ? S.min.delete(k) : S.min.add(k); ls.set("min", [...S.min]); render(); }
 function badgeFecha(c) {
   if (!c.inicio && !c.fecha) return null;
+  if (!c.inicio && c.tipo !== "Hito") return null;
   if (!c.inicio) return h("span", { class: "bd f prov", title: "Fecha sin cerrar" }, ico("reloj"), c.fecha.replace(/\s*\(provisional\)/i, "") + (/provisional/i.test(c.fecha) ? " · prov." : ""));
   const f = fd(c.inicio), t = utcDe(c.inicio, !f.hora), now = Date.now();
   let k = ""; if (c.estado === "Entregado") k = "ok"; else if (now > t && c.tipo === "Hito") k = "pasada"; else if (t > now && t - now < 864e5) k = "pronto";
