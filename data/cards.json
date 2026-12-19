@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T22:28:51Z",
+ "generado": "2026-12-19T22:31:49Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "cards": [
   {
@@ -13,12 +13,14 @@
    "responsable": "Sergio del Castillo / Carlos Chacón",
    "fecha": "",
    "resumen": "Ejemplo del formato: una portada grande, pasos con su captura y un entregable al final. Las capturas son de herramientas MIAWS existentes. No es el programa del curso TEC, que aún no está decidido.",
-   "portada": "img/modelo_01_typology_bench.jpg",
+   "portada": "img/modelo_03_planta_os_detalles.jpg",
    "pasos": [
     {
      "titulo": "1. Fija el caso",
      "texto": "Misma luz y misma carga, nueve formas de resolverla. Se eligen apoyo, acero y canto de la cercha antes de mirar nada.",
-     "imgs": []
+     "imgs": [
+      "img/modelo_01_typology_bench.jpg"
+     ]
     },
     {
      "titulo": "2. Lee el resultado, no solo el dibujo",
@@ -59,7 +61,7 @@
    ],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:18:18Z"
+   "actualizada": "2026-12-19T22:31:37Z"
   },
   {
    "numero": 2,
@@ -302,12 +304,12 @@
    "responsable": "Iago Romero Ogando",
    "fecha": "",
    "resumen": "Los datos del proyecto como argumento de diseño: cruce de fuentes asistido por IA con verificación y trazabilidad; campos de simulación en su contexto; poblaciones de alternativas mediante embeddings y reducción de dimensionalidad; atlas interactivo del proyecto. Qué se cubre en el curso TEC: por decidir.",
-   "portada": "img/portada_F08_datos.jpg",
+   "portada": "img/portada_F08_mosaico_vistas.jpg",
    "pasos": [],
    "entregables": [],
    "cerrada": false,
    "comentarios": 0,
-   "actualizada": "2026-12-19T22:28:35Z"
+   "actualizada": "2026-12-19T22:31:35Z"
   },
   {
    "numero": 14,
