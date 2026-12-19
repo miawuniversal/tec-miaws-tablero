@@ -1,0 +1,57 @@
+name: Tarjeta del tablero
+description: Una sesión, un paso a paso, un entregable o un hito
+title: "[Tarjeta] "
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Tarjeta, Orden del día, Hito]
+    validations: {required: true}
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: Módulo
+      options: [Transversal, "F00 Essential Workflows", "F01 Fundamentals · AI Setups", "F02 AI Territory", "F03 AI Modeling", "F04 AI Design", "F05 AI Simulation", "F06 AI Explorations", "F07 AI Documentation", "F08 AI Dataviz", "F09 AI Integration"]
+    validations: {required: true}
+  - type: dropdown
+    id: sesion
+    attributes:
+      label: Sesión
+      options: [Sin sesión, S1, S2, S3, S4, S5, S6, S7, S8]
+    validations: {required: true}
+  - type: dropdown
+    id: estado
+    attributes:
+      label: Estado
+      options: [Por preparar, En marcha, Listo para sesión, Entregado]
+    validations: {required: true}
+  - type: input
+    id: responsable
+    attributes:
+      label: Responsable
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha
+      description: Si es provisional, escríbelo (provisional).
+  - type: textarea
+    id: resumen
+    attributes:
+      label: Resumen
+      description: Dos o tres líneas.
+  - type: textarea
+    id: portada
+    attributes:
+      label: Portada
+      description: Arrastra aquí la captura grande. La primera imagen es la portada de la tarjeta.
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Paso a paso
+      description: Cada paso empieza con "#### Título". Debajo, el texto y las capturas (arrástralas).
+  - type: textarea
+    id: entregables
+    attributes:
+      label: Entregables
+      description: Una línea por entregable, con un guion delante.

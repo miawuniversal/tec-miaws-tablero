@@ -1,0 +1,189 @@
+/* MIAWS design tokens. The ONLY file where colours, fonts and sizes are defined.
+   Everything else (layouts, scripts, artifacts) references these names. Rules: DESIGN.md.
+   Font files load by path relative to this file, so output is identical on every machine. */
+
+
+:root {
+  /* ---- Core: every output ---- */
+  --magenta: #E50DE5;            /* the one accent */
+  --magenta-ink: #AE0AAE;        /* small magenta text on white */
+  --ink: #111111;
+  --ink-soft: #3A3A3A;
+  --ink-muted: #6E6E6E;
+  --on-dark: #FFFFFF;
+  --on-dark-muted: #9A9A9A;
+  --on-dark-soft: #DEDEDE;       /* all text of dark emails: pure white glares (7-dic-2026, Carlos) */
+  --on-magenta: #0A0A0A;         /* small text on magenta, never white */
+  --canvas: #FFFFFF;
+  --night: #0A0A0A;
+  --night-rgb: 10, 10, 10;       /* for rgba(var(--night-rgb), .6) glass on black reels */
+  --raised: #F2F2F2;
+  --raised-night: #161616;
+  --hair: #DCDCDC;
+  --hair-night: #2E2E2E;
+
+  /* ---- Data (charts and result columns only; highlight series = --magenta, rest = greys) ---- */
+  --data-negative: #B5544E;
+  --data-positive: #2E7D4F;
+
+  /* ---- Lavender: flat accents in actas and documents (rules, section numbers, bars, table heads) ---- */
+  --lav: #C4B4EE;
+  --lav-deep: #7A68B0;           /* small lavender labels and codes on white */
+  --lav-ink: #5A3FB0;            /* acta subheads and links */
+  --lav-wash: #F0EDF7;           /* acta table header */
+  --lav-hair: #D9D5E4;           /* acta table rules */
+  --plum: #2E2440;               /* dark summary boxes, document back page */
+  --plum-ink: #1A1526;           /* acta body text */
+  --plum-muted: #6A6478;         /* acta attendees line */
+  --paper: #F4F4F4;              /* document fact panels */
+
+  /* ---- Iridescent tier: gradients and glow, social video, decks, HTML artifacts only (never print) ---- */
+  --lilac: #E0C9FF;
+  --cyan: #A9E8FF;
+  --iri-night: #100C18;
+  --iri-night-rgb: 16, 12, 24;   /* for rgba(var(--iri-night-rgb), .5) scrims */
+  /* ---- 3D model layer accents: only to colour model layers in renders while they are being modelled (2026-11-02) ---- */
+  --layer-orange: #FF6A1A;
+  --layer-lime: #C6FF2E;
+  --layer-red: #E8323C;          /* 2026-11-09: full rainbow so every model layer reads apart (Ainhoa) */
+  --layer-yellow: #FFD21F;
+  --layer-green: #1FBF5B;
+  --layer-teal: #18C7C0;
+  --layer-blue: #2F6BFF;
+  --layer-purple: #8A3FFC;
+  --layer-pink: #FF5FA8;
+  /* ---- Colores de lamina: solo como fondo plano de las laminas de exportacion de artifacts (2026-11-23, Ainhoa) ---- */
+  --sheet-klein: #002FA7;
+  --sheet-fluor-yellow: #EDFF21;
+  --sheet-fluor-orange: #FF5A0A;   /* naranja fluor: portadas de BAI (propuesto 2026-12-09, Redes) */
+  /* fondos de artifact (2026-11-23, decision de Ainhoa): los cinco fondos pastel del pincel generativo. Solo como fondo plano del lienzo de dibujo de un artifact */
+  --artifact-bg-lime: #C9F096;
+  --artifact-bg-blue: #B6C0E0;
+  --artifact-bg-pink: #F4C3D0;
+  --artifact-bg-sand: #EADCB8;
+  --artifact-bg-lilac: #D5C4F0;
+  /* ---- Materiales constructivos: solo para colorear por material los detalles constructivos (planta, 3D y despiece) y su leyenda (2026-11-21, Ainhoa) ---- */
+  --mat-steel: #4F5B66;          /* acero estructural */
+  --mat-plate: #262B30;          /* chapa y perfiles de acero pintados de negro */
+  --mat-concrete: #C8C2B4;       /* hormigon */
+  --mat-plaster: #EAE5DA;        /* revestimientos y proteccion interior */
+  --mat-alu: #B4C2CC;            /* aluminio */
+  --mat-alu-dark: #8FA1AD;       /* aluminio, piezas pequenas */
+  --mat-glass: #8CC7D6;          /* vidrio (usar translucido) */
+  --mat-seal: #C0553B;           /* sellados y juntas */
+  --mat-bronze: #7B5A3C;         /* bronce (2026-11-21, tarde) */
+  --mat-alu-bronze: #4A423A;     /* aluminio anodizado oscuro */
+  --grad-iri: linear-gradient(105deg, var(--lav), var(--cyan) 48%, var(--lilac));
+  --grad-iri-rule: linear-gradient(90deg, var(--lav), var(--cyan));
+  --glow-iri: drop-shadow(0 0 10px rgba(169, 232, 255, .65)) drop-shadow(0 0 20px rgba(196, 180, 238, .45));
+
+  /* ---- Web · miaws.com (reference tier, synced 2026-09-28) ----------------------------------------
+     The website's own palette, a SEPARATE system: pastel page, dark ink text, violet accent.
+     Source of truth: the website repo (docs/design/COLOR_PALETTE.md, src/lib/dailyPalette.ts), not this file.
+     Every name starts with --web- so it can be found and left out. Rules: DESIGN.md section 3, "Web reference". */
+  --web-mesh-base: #C4B4EE;      /* page background base (same value as --lav) */
+  --web-mesh-1: #A8BEF7;         /* blob 1, pastel blue, left */
+  --web-mesh-2: #F4A8D8;         /* blob 2, pastel pink, right */
+  --web-mesh-3: #F7B8E2;         /* blob 3, pastel rose, bottom right */
+  --web-mesh-4: #B8D8FD;         /* blob 4, sky pastel, top centre */
+  --web-purple: #8E72D5;         /* primary accent: CTAs, badges, links */
+  --web-purple-dark: #6A55C0;    /* hover / pressed */
+  --web-blue: #5A78E8;           /* secondary accent: links in content */
+  --web-pink: #C050A0;           /* pink, darkened for legibility */
+  --web-text: rgba(30, 15, 50, .88);        /* headings on the pastel page */
+  --web-text-muted: rgba(30, 15, 50, .52);  /* body copy, secondary labels */
+  --web-border: rgba(30, 15, 50, .11);      /* card borders, dividers */
+  --web-surface: rgba(255, 255, 255, .52);  /* glass cards and panels */
+  --web-offcontract-magenta: #C4007A;       /* shipped in brand.css / index.css, NOT in the web contract */
+  /* Daily mesh palettes (dailyPalette.ts, one per day of year): 1 = left blob, 2 = right, 3 = bottom, 4 = top, 5 = base */
+  --web-day-00-1: #A8BEF7;  --web-day-00-2: #F4A8D8;  --web-day-00-3: #F7B8E2;  --web-day-00-4: #B8D8FD;  --web-day-00-5: #C4B4EE;   /* Lavender & Rose */
+  --web-day-01-1: #A0DCC8;  --web-day-01-2: #F5B298;  --web-day-01-3: #F8C0A4;  --web-day-01-4: #B4ECD4;  --web-day-01-5: #BEDDD0;   /* Mint & Coral */
+  --web-day-02-1: #F8C4A0;  --web-day-02-2: #A8D8B0;  --web-day-02-3: #B4E0B8;  --web-day-02-4: #FAD4B0;  --web-day-02-5: #DDD4C4;   /* Peach & Sage */
+  --web-day-03-1: #C8B4F0;  --web-day-03-2: #F5E090;  --web-day-03-3: #F7E89C;  --web-day-03-4: #D4BCF6;  --web-day-03-5: #D4C8F0;   /* Lilac & Honey */
+  --web-day-04-1: #A4D4F8;  --web-day-04-2: #F4A4B4;  --web-day-04-3: #F7B4C4;  --web-day-04-4: #BCE8FC;  --web-day-04-5: #C4D8F0;   /* Sky & Blush */
+  --web-day-05-1: #B0D8B4;  --web-day-05-2: #D4A8E0;  --web-day-05-3: #DCB8E8;  --web-day-05-4: #C0E8C4;  --web-day-05-5: #C8D8C4;   /* Sage & Mauve */
+  --web-day-06-1: #ACACF4;  --web-day-06-2: #F4BCA0;  --web-day-06-3: #F7C8A8;  --web-day-06-4: #BCC4F8;  --web-day-06-5: #C8C4F0;   /* Periwinkle & Apricot */
+  --web-day-07-1: #C0DFF8;  --web-day-07-2: #F8EEA0;  --web-day-07-3: #FAF4B0;  --web-day-07-4: #D0ECFC;  --web-day-07-5: #DCE8F0;   /* Powder & Butter */
+  --web-day-08-1: #F0B4C4;  --web-day-08-2: #9ED8CC;  --web-day-08-3: #ACE0D4;  --web-day-08-4: #F4C4D0;  --web-day-08-5: #D4D8D4;   /* Blush & Seafoam */
+  --web-day-09-1: #C0A8F0;  --web-day-09-2: #F5E4C0;  --web-day-09-3: #F7EACC;  --web-day-09-4: #CCB4F4;  --web-day-09-5: #D0C4E8;   /* Violet & Champagne */
+  --web-day-10-1: #B0C4E0;  --web-day-10-2: #F4E0C0;  --web-day-10-3: #F6E8CC;  --web-day-10-4: #C0D0E8;  --web-day-10-5: #CCD4E0;   /* Dusk & Cream */
+
+  /* ---- Type ---- */
+  --sans: "MIAWS Helvetica", "MIAWS Helvetica Full", "Helvetica Neue", Inter, Helvetica, Arial, sans-serif;   /* Full first: the Light weight has no € or ·. Then Inter, because Windows maps "Helvetica" to Arial */
+  --sans-print: "MIAWS Helvetica", "MIAWS Helvetica Full", "MIAWS Emoji", "Helvetica Neue", Helvetica, Arial, sans-serif;   /* Full second: it carries the € and the · that the Light weight lacks. Emoji as plain text glyphs */
+  --pixel: "MIAWS Pixel", "DePixel Breit", Tiny5, monospace;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --track-label: .24em;          /* uppercase labels */
+
+  /* Slide scale (1920 x 1080); social and web scale from it, see DESIGN.md > Formats */
+  --display-xl: 168px;  --display-lg: 120px;  --headline: 72px;  --title: 44px;
+  --lead: 36px;  --body: 28px;  --label: 18px;
+
+  /* A4 print scale */
+  --a4-title: 21pt;  --a4-h3: 11.5pt;  --a4-body: 10.5pt;  --a4-small: 9pt;  --a4-label: 7.5pt;
+  --a4-leading: 1.6;
+}
+
+/* ---- Tema claro / oscuro de las salas y paneles HTML (Oficina MIAWS, 8-dic-2026, Ainhoa) ----
+   Solo nombres semanticos que apuntan a valores de arriba: ningun hex nuevo.
+   Por defecto sigue al sistema; el boton de tema pone data-theme="light" o "dark" en <html> y lo recuerda.
+   El magenta sigue saliendo una sola vez por vista en los dos temas. */
+:root, [data-theme="light"] {
+  --ui-bg: var(--canvas);
+  --ui-surface: var(--raised);
+  --ui-panel: var(--paper);
+  --ui-text: var(--ink);
+  --ui-text-soft: var(--ink-soft);
+  --ui-text-muted: var(--ink-muted);
+  --ui-hair: var(--hair);
+  --ui-accent: var(--magenta);
+  --ui-accent-text: var(--magenta-ink);
+  --ui-on-accent: var(--on-magenta);
+  --ui-label: var(--lav-deep);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --ui-bg: var(--night);
+  --ui-surface: var(--raised-night);
+  --ui-panel: var(--raised-night);
+  --ui-text: var(--on-dark-soft);
+  --ui-text-soft: var(--on-dark-soft);
+  --ui-text-muted: var(--on-dark-muted);
+  --ui-hair: var(--hair-night);
+  --ui-accent: var(--magenta);
+  --ui-accent-text: var(--magenta);
+  --ui-on-accent: var(--on-magenta);
+  --ui-label: var(--lav);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ui-bg: var(--night);
+    --ui-surface: var(--raised-night);
+    --ui-panel: var(--raised-night);
+    --ui-text: var(--on-dark-soft);
+    --ui-text-soft: var(--on-dark-soft);
+    --ui-text-muted: var(--on-dark-muted);
+    --ui-hair: var(--hair-night);
+    --ui-accent: var(--magenta);
+    --ui-accent-text: var(--magenta);
+    --ui-on-accent: var(--on-magenta);
+    --ui-label: var(--lav);
+    color-scheme: dark;
+  }
+}
+
+/* ---- Color por sala de la Oficina MIAWS (post-its de Decidir, tarjetas, chips; 8-dic-2026, Ainhoa) ----
+   Ningun hex nuevo: cada sala toma un pastel que ya existe. Son papel: el mismo relleno en claro y en oscuro,
+   siempre con texto --ui-sala-ink (tinta) encima. Nunca magenta, que sigue siendo el unico acento. */
+:root {
+  --sala-0: var(--mat-concrete);        /* Manager: neutro, el tablero */
+  --sala-1: var(--artifact-bg-lime);    /* Admisiones */
+  --sala-2: var(--artifact-bg-sand);    /* UPM y Finanzas */
+  --sala-3: var(--artifact-bg-blue);    /* Academico */
+  --sala-4: var(--cyan);                /* Alianzas */
+  --sala-5: var(--artifact-bg-pink);    /* Redes y contenido */
+  --sala-6: var(--artifact-bg-lilac);   /* Campanas de pago */
+  --sala-7: var(--lav);                 /* Marca, web y diseno */
+  --ui-sala-ink: var(--ink);
+}
