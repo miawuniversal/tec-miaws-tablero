@@ -1,0 +1,261 @@
+{
+ "generado": "2026-12-19T22:18:32Z",
+ "repo": "miawuniversal/tec-miaws-tablero",
+ "cards": [
+  {
+   "numero": 1,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/1",
+   "titulo": "Modelo de paso a paso: de la herramienta al entregable",
+   "tipo": "Tarjeta",
+   "modulo": "Transversal",
+   "sesion": "Sin sesión",
+   "estado": "Listo para sesión",
+   "responsable": "Sergio del Castillo / Carlos Chacón",
+   "fecha": "",
+   "resumen": "Ejemplo del formato: una portada grande, pasos con su captura y un entregable al final. Las capturas son de herramientas MIAWS existentes. No es el programa del curso TEC, que aún no está decidido.",
+   "portada": "img/modelo_01_typology_bench.jpg",
+   "pasos": [
+    {
+     "titulo": "1. Fija el caso",
+     "texto": "Misma luz y misma carga, nueve formas de resolverla. Se eligen apoyo, acero y canto de la cercha antes de mirar nada.",
+     "imgs": [
+      "img/modelo_01_typology_bench.jpg"
+     ]
+    },
+    {
+     "titulo": "2. Lee el resultado, no solo el dibujo",
+     "texto": "Cada tipología con su masa por metro cuadrado, su coste y su CO2. El dibujo convence. La tabla decide.",
+     "imgs": []
+    },
+    {
+     "titulo": "3. Del modelo a las mediciones",
+     "texto": "El mismo modelo alimenta la normativa, el pliego, las mediciones y el presupuesto. Datos de muestra, solo para enseñar el formato.",
+     "imgs": [
+      "img/modelo_02_planta_os_modelo.jpg"
+     ]
+    },
+    {
+     "titulo": "4. Del modelo al detalle",
+     "texto": "Cambia un parámetro del proyecto y los cuatro detalles se regeneran con sus comprobaciones.",
+     "imgs": [
+      "img/modelo_03_planta_os_detalles.jpg"
+     ]
+    },
+    {
+     "titulo": "5. Simula y decide",
+     "texto": "Isotermas, transmitancia y temperatura de la superficie más fría. Mueve un control y mira qué cambia.",
+     "imgs": [
+      "img/modelo_04_termico_balcon.jpg"
+     ]
+    },
+    {
+     "titulo": "6. Anota el entregable",
+     "texto": "Una frase con la decisión, la captura que la prueba y el enlace a la herramienta.",
+     "imgs": []
+    }
+   ],
+   "entregables": [
+    "Captura final de la herramienta con la decisión marcada",
+    "Frase de decisión (una línea)",
+    "Enlace a la herramienta"
+   ],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:18Z"
+  },
+  {
+   "numero": 2,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/2",
+   "titulo": "Orden del día · Sesión 1 (plantilla)",
+   "tipo": "Orden del día",
+   "modulo": "Transversal",
+   "sesion": "S1",
+   "estado": "Por preparar",
+   "responsable": "Por asignar",
+   "fecha": "Por confirmar (provisional)",
+   "resumen": "Plantilla para rellenar. Sin contenido del curso TEC hasta que se decida el programa: duplica esta tarjeta para cada sesión.",
+   "portada": null,
+   "pasos": [
+    {
+     "titulo": "00:00 · Bienvenida y objetivo de la sesión",
+     "texto": "Qué se va a ver y qué se llevan al terminar. Una frase.",
+     "imgs": []
+    },
+    {
+     "titulo": "00:00 · Demostración en vivo",
+     "texto": "La herramienta o el flujo del día, con su paso a paso. Adjunta aquí las capturas.",
+     "imgs": []
+    },
+    {
+     "titulo": "00:00 · Ejercicio guiado",
+     "texto": "Qué hacen los estudiantes y cuánto tiempo tienen.",
+     "imgs": []
+    },
+    {
+     "titulo": "00:00 · Cierre y entregable",
+     "texto": "Qué entregan, cuándo y a quién.",
+     "imgs": []
+    },
+    {
+     "titulo": "00:00 · Hablar de MIAWS",
+     "texto": "Un minuto sobre el programa. Datos solo del Source of Truth.",
+     "imgs": []
+    }
+   ],
+   "entregables": [
+    "Entregable de la sesión (por definir)"
+   ],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:19Z"
+  },
+  {
+   "numero": 3,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/3",
+   "titulo": "Entrega 1 · actividad más elaborada",
+   "tipo": "Hito",
+   "modulo": "Transversal",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Por asignar",
+   "fecha": "Después del 15 de enero 2027 (provisional)",
+   "resumen": "Primera entrega, una actividad más elaborada. Fecha provisional: se confirma con el TEC.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [
+    "Por definir con el TEC"
+   ],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:20Z"
+  },
+  {
+   "numero": 4,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/4",
+   "titulo": "Entrega final",
+   "tipo": "Hito",
+   "modulo": "Transversal",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Por asignar",
+   "fecha": "22 de enero 2027 (provisional)",
+   "resumen": "Entrega final del curso. Fecha provisional: se confirma con el TEC.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [
+    "Por definir con el TEC"
+   ],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:21Z"
+  },
+  {
+   "numero": 5,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/5",
+   "titulo": "F00 Essential Workflows",
+   "tipo": "Tarjeta",
+   "modulo": "F00",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Manuel Montoro",
+   "fecha": "",
+   "resumen": "Mindset, montaje del entorno de IA y primeros agentes y flujos de trabajo. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:22Z"
+  },
+  {
+   "numero": 6,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/6",
+   "titulo": "F01 Fundamentals · AI Setups",
+   "tipo": "Tarjeta",
+   "modulo": "F01",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Antía Fernández",
+   "fecha": "",
+   "resumen": "Funcionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional; adquisición, integración y verificación de datos heterogéneos; modelo semántico del proyecto (grafo de conocimiento) y pipelines reproducibles. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:23Z"
+  },
+  {
+   "numero": 7,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/7",
+   "titulo": "F02 AI Territory",
+   "tipo": "Tarjeta",
+   "modulo": "F02",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Melanie Waidler",
+   "fecha": "",
+   "resumen": "Pipelines automatizados de análisis de sitio sobre datos públicos (Catastro, IGN, Copernicus, OpenStreetMap) orquestados con IA; informe interpretativo generado con modelos de lenguaje y verificado; modelo 3D de contexto integrado en el entorno de diseño. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:24Z"
+  },
+  {
+   "numero": 8,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/8",
+   "titulo": "F03 AI Modeling",
+   "tipo": "Tarjeta",
+   "modulo": "F03",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Federico Luis del Blanco García",
+   "fecha": "",
+   "resumen": "Modelado y articulación de formas y espacios complejos con asistencia de IA: modelado procedural, fundamentos matemáticos de la geometría computacional y generación de variaciones en los subsistemas del proyecto mediante scripts generados por IA; conexión de los modelos de IA con el entorno de modelado mediante protocolos como MCP; captura del espacio real mediante renderizado neuronal (NeRF, Gaussian Splatting) como punto de partida del modelo. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:25Z"
+  },
+  {
+   "numero": 9,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/9",
+   "titulo": "F04 AI Design",
+   "tipo": "Tarjeta",
+   "modulo": "F04",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Carlos Chacón Pérez",
+   "fecha": "",
+   "resumen": "Formulación del problema como sistema de reglas; exploración del espacio de soluciones con métricas comparativas (clustering, reducción de dimensionalidad, frentes de Pareto, optimización multiobjetivo); generación y depuración de sistemas asistida por IA; validación del sistema elegido frente a restricciones de producción. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:26Z"
+  },
+  {
+   "numero": 10,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/10",
+   "titulo": "F05 AI Simulation",
+   "tipo": "Tarjeta",
+   "modulo": "F05",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "José Ignacio Kempff Seleme",
+   "fecha": "",
+   "resumen": "Validación a dos fidelidades (motor validado frente a modelo sustituto) con el error cuantificado, aplicada a la simulación ambiental, bioclimática y estructural; muestreo del espacio de diseño, análisis de sensibilidad y optimización; entrenamiento de un modelo sustituto con redes neuronales y límites de su uso; evidencia de desempeño frente a indicadores urbanos. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:27Z"
+  }
+ ]
+}
