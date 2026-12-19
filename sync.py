@@ -4,8 +4,7 @@ Uso: python3 sync.py   (necesita gh con sesion, o GH_TOKEN en el entorno)."""
 import json, os, re, subprocess, sys, datetime, pathlib
 
 ROOT = pathlib.Path(__file__).parent
-repo = os.environ.get("GITHUB_REPOSITORY") or json.loads(
-    subprocess.check_output(["gh", "repo", "view", "--json", "nameWithOwner"], cwd=ROOT))["nameWithOwner"]
+repo = os.environ.get("GITHUB_REPOSITORY") or "miawuniversal/tec-miaws-tablero"
 raw = subprocess.check_output(["gh", "api", f"repos/{repo}/issues?state=all&per_page=100", "--paginate"], cwd=ROOT)
 txt = raw.decode("utf-8")
 issues = []
@@ -38,6 +37,9 @@ for it in issues:
     for blk in re.split(r"(?m)^####\s+", s.get("Paso a paso", ""))[1:]:
         head, _, rest = blk.partition("\n")
         pasos.append({"titulo": head.strip(), "texto": plain(rest), "imgs": imgs(rest)})
+    cover = (imgs(s.get("Portada", "")) or [None])[0]
+    if pasos and cover and pasos[0]["imgs"][:1] == [cover]:   # la portada no se repite en el primer paso
+        pasos[0]["imgs"] = pasos[0]["imgs"][1:]
     ent = [l.lstrip("-* ").strip() for l in s.get("Entregables", "").split("\n") if l.strip()]
     mod = s.get("Módulo", "Transversal")
     cards.append({
@@ -51,6 +53,6 @@ for it in issues:
 cards.sort(key=lambda c: c["numero"])
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "data" / "cards.json").write_text(json.dumps(
-    {"generado": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z", "repo": repo, "cards": cards},
+    {"generado": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "repo": repo, "cards": cards},
     ensure_ascii=False, indent=1), encoding="utf-8")
 print("tarjetas:", len(cards))

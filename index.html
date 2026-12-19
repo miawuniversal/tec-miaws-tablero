@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TEC × MIAWS · Tablero</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+/* Solo nombres de tokens.css. Ningun hex ni tamano de fuente fuera de aqui. */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--ui-bg);color:var(--ui-text);font:400 15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--ui-accent-text);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}
+.label{font-weight:700;font-size:11px;letter-spacing:var(--track-label);text-transform:uppercase;color:var(--ui-label)}
+.muted{color:var(--ui-text-muted)}
+/* cabecera fija */
+header{flex:none;display:flex;align-items:center;gap:16px;padding:12px clamp(12px,3vw,32px);border-bottom:1px solid var(--ui-hair);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{height:22px;display:block}
+.brand h1{font-size:17px;font-weight:700;letter-spacing:-.01em;margin:0;white-space:nowrap}
+.brand small{font-weight:300;color:var(--ui-text-muted);font-size:13px}
+.spacer{flex:1}
+.btn{border:1px solid var(--ui-hair);background:var(--ui-surface);padding:8px 14px;font-weight:700;font-size:13px;text-decoration:none;color:var(--ui-text);display:inline-block}
+.btn:hover{border-color:var(--ui-text)}
+.btn.primary{background:var(--ui-accent);color:var(--ui-on-accent);border-color:var(--ui-accent)}
+/* pestanas */
+nav[role=tablist]{flex:none;display:flex;gap:0;padding:0 clamp(12px,3vw,32px);border-bottom:1px solid var(--ui-hair);overflow-x:auto}
+nav button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 18px 10px;text-align:left;white-space:nowrap}
+nav button b{display:block;font-size:14px}
+nav button span{display:block;font-size:12px;color:var(--ui-text-muted);font-weight:300}
+nav button[aria-selected=true]{border-bottom-color:var(--ui-text)}
+nav button[aria-selected=true] b{font-weight:700}
+main{flex:1;min-height:0;display:flex;flex-direction:column}
+[role=tabpanel]{flex:1;min-height:0;display:none;flex-direction:column}
+[role=tabpanel].on{display:flex}
+/* barra del tablero */
+.bar{flex:none;display:flex;gap:12px;align-items:center;padding:12px clamp(12px,3vw,32px);flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--ui-hair)}
+.seg button{background:none;border:0;padding:7px 14px;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--ui-text);color:var(--ui-bg);font-weight:700}
+.bar input[type=search]{background:var(--ui-surface);border:1px solid var(--ui-hair);color:var(--ui-text);padding:7px 12px;font:inherit;font-size:13px;min-width:180px}
+.stamp{font-size:12px;color:var(--ui-text-muted)}
+/* kanban: lo unico que se desplaza es el propio tablero */
+.board{flex:1;min-height:0;display:flex;gap:14px;overflow:auto;padding:4px clamp(12px,3vw,32px) 20px;scroll-snap-type:x proximity}
+.col{flex:0 0 290px;display:flex;flex-direction:column;background:var(--ui-surface);min-height:0;scroll-snap-align:start}
+.col>header{border:0;padding:12px 14px 8px;display:block}
+.col>header h2{margin:0;font-size:13px;font-weight:700;line-height:1.25;text-transform:uppercase;letter-spacing:.04em}
+.col>header small{color:var(--ui-text-muted);font-size:12px;font-weight:300;display:block;margin-top:2px}
+.cards{overflow-y:auto;padding:4px 10px 10px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card{background:var(--ui-bg);border:1px solid var(--ui-hair);text-align:left;padding:0;width:100%;display:block}
+.card:hover{border-color:var(--ui-text)}
+.cover{aspect-ratio:16/10;background:var(--ui-panel);display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--ui-hair)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover img.glyph{width:46%;height:auto;object-fit:contain}
+[data-theme=dark] .glyph{filter:invert(1)}
+.card .t{padding:10px 12px 4px;font-weight:700;font-size:14px;line-height:1.25}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px 12px;align-items:center}
+.chip{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--ui-hair);color:var(--ui-text-soft)}
+.chip.prov{border-style:dashed}
+.dot{width:8px;height:8px;display:inline-block;margin-right:5px;background:var(--ui-text-muted)}
+.dot.e1{background:var(--ui-text-muted)}.dot.e2{background:var(--layer-yellow)}.dot.e3{background:var(--data-positive)}.dot.e4{background:var(--ui-text)}
+.attach{font-size:12px;color:var(--ui-text-muted)}
+.empty{padding:14px;font-size:13px;color:var(--ui-text-muted);border:1px dashed var(--ui-hair)}
+/* paneles de lectura */
+.read{flex:1;min-height:0;overflow:auto;padding:20px clamp(12px,3vw,32px) 32px}
+.read .inner{max-width:980px}
+.read h2{margin:0 0 4px;font-size:26px;letter-spacing:-.02em}
+.sessbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.sessbar button{background:var(--ui-surface);border:1px solid var(--ui-hair);padding:7px 14px;font-size:13px}
+.sessbar button[aria-pressed=true]{background:var(--ui-text);color:var(--ui-bg);font-weight:700}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--ui-text)}
+.tl li{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--ui-hair)}
+.tl .hr{font-family:var(--mono);font-size:14px;color:var(--ui-text-muted)}
+.tl h3{margin:0 0 4px;font-size:16px}
+.tl p{margin:0;color:var(--ui-text-soft);white-space:pre-line}
+.tl img{max-width:100%;margin-top:10px;display:block;border:1px solid var(--ui-hair)}
+.milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:16px}
+.ms{border:1px solid var(--ui-hair);padding:18px;background:var(--ui-surface)}
+.ms .when{font-size:24px;font-weight:700;letter-spacing:-.02em;margin:6px 0 8px}
+.ms ul{margin:8px 0 14px;padding-left:18px}
+.how ol{padding-left:20px}.how li{margin:0 0 10px}
+.paste{background:var(--ui-surface);border:1px solid var(--ui-hair);padding:14px 16px;font-size:14px;white-space:pre-line;margin-top:8px}
+/* ficha lateral */
+#scrim{position:fixed;inset:0;background:rgba(var(--night-rgb),.5);display:none;z-index:20}
+#scrim.on{display:block}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--ui-bg);border-left:1px solid var(--ui-hair);z-index:21;display:none;flex-direction:column}
+#drawer.on{display:flex}
+#drawer .dh{flex:none;display:flex;align-items:flex-start;gap:12px;padding:16px 20px;border-bottom:1px solid var(--ui-hair)}
+#drawer .dh h2{margin:0;font-size:21px;line-height:1.2;letter-spacing:-.02em;flex:1}
+#drawer .db{flex:1;min-height:0;overflow:auto;padding:0 20px 28px}
+#drawer .big{margin:18px 0 0;border:1px solid var(--ui-hair);display:block;width:100%}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.meta div span{display:block}
+.meta .v{font-weight:700}
+.step{margin-top:20px;padding-top:14px;border-top:1px solid var(--ui-hair)}
+.step h3{margin:0 0 6px;font-size:17px}
+.step p{margin:0;white-space:pre-line;color:var(--ui-text-soft)}
+.step img{width:100%;display:block;margin-top:10px;border:1px solid var(--ui-hair)}
+.ents{margin:6px 0 0;padding-left:18px}
+.err{padding:20px;border:1px solid var(--data-negative);margin:20px clamp(12px,3vw,32px)}
+@media (max-width:700px){
+  .col{flex-basis:84%}
+  .tl li{grid-template-columns:1fr;gap:2px}
+  .brand small{display:none}
+  nav button{padding:10px 12px 8px}
+  nav button span{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="img/MIAWS_isotipo_W_magenta.svg" alt="MIAWS"><h1>TEC × MIAWS <small>· Tablero del curso de enero</small></h1></div>
+  <div class="spacer"></div>
+  <span class="stamp" id="stamp"></span>
+  <button class="btn" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+  <a class="btn primary" id="newcard" target="_blank" rel="noopener">Nueva tarjeta</a>
+</header>
+<nav role="tablist" aria-label="Secciones">
+  <button role="tab" id="t-tablero" aria-controls="p-tablero" aria-selected="true"><b>Tablero</b><span>tarjetas por módulo, sesión o estado</span></button>
+  <button role="tab" id="t-orden" aria-controls="p-orden" aria-selected="false"><b>Orden del día</b><span>la sesión, minuto a minuto</span></button>
+  <button role="tab" id="t-fechas" aria-controls="p-fechas" aria-selected="false"><b>Fechas</b><span>entregas, provisionales</span></button>
+  <button role="tab" id="t-uso" aria-controls="p-uso" aria-selected="false"><b>Cómo se usa</b><span>tres gestos</span></button>
+</nav>
+<main>
+  <section role="tabpanel" id="p-tablero" class="on" aria-labelledby="t-tablero">
+    <div class="bar">
+      <span class="label">Agrupar</span>
+      <div class="seg" role="group" aria-label="Agrupar columnas">
+        <button type="button" data-g="modulo" aria-pressed="true">Por módulo</button>
+        <button type="button" data-g="sesion" aria-pressed="false">Por sesión</button>
+        <button type="button" data-g="estado" aria-pressed="false">Por estado</button>
+      </div>
+      <input type="search" id="q" placeholder="Buscar tarjeta" aria-label="Buscar tarjeta">
+      <span class="stamp" id="count"></span>
+    </div>
+    <div class="board" id="board" tabindex="-1"></div>
+  </section>
+  <section role="tabpanel" id="p-orden" aria-labelledby="t-orden"><div class="read"><div class="inner" id="orden"></div></div></section>
+  <section role="tabpanel" id="p-fechas" aria-labelledby="t-fechas"><div class="read"><div class="inner" id="fechas"></div></div></section>
+  <section role="tabpanel" id="p-uso" aria-labelledby="t-uso"><div class="read"><div class="inner how" id="uso"></div></div></section>
+</main>
+<div id="scrim"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle">
+  <div class="dh"><h2 id="dtitle"></h2><a class="btn" id="dopen" target="_blank" rel="noopener">Abrir en GitHub</a><button class="btn" id="dclose" type="button">Cerrar</button></div>
+  <div class="db" id="dbody"></div>
+</aside>
+<script>
+const REPO = "miawuniversal/tec-miaws-tablero";
+const NEW_URL = `https://github.com/${REPO}/issues/new?template=tarjeta.yml`;
+const MODS = [
+  ["Transversal","Transversal","Formato, hitos y plantillas"],
+  ["F00","Essential Workflows",""],["F01","Fundamentals · AI Setups",""],["F02","AI Territory",""],["F03","AI Modeling",""],["F04","AI Design",""],
+  ["F05","AI Simulation",""],["F06","AI Explorations",""],["F07","AI Documentation",""],["F08","AI Dataviz",""],["F09","AI Integration",""]];
+const SESIONES = ["S1","S2","S3","S4","S5","S6","S7","S8"];
+const ESTADOS = ["Por preparar","En marcha","Listo para sesión","Entregado"];
+let DATA = {cards: []}, group = "modulo", query = "";
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const isProv = c => /provisional/i.test(c.fecha || "");
+
+function groupsFor(g) {
+  if (g === "modulo") return MODS.map(([k, n, s]) => ({key: k, title: k === "Transversal" ? "Transversal" : k + " · " + n, sub: s, test: c => c.modulo === k}));
+  if (g === "sesion") return [...SESIONES.map(s => ({key: s, title: "Sesión " + s.slice(1), sub: "provisional", test: c => c.sesion === s})),
+    {key: "Sin sesión", title: "Sin sesión", sub: "por asignar", test: c => !SESIONES.includes(c.sesion)}];
+  return ESTADOS.map(e => ({key: e, title: e, sub: "", test: c => c.estado === e}));
+}
+function coverEl(c) {
+  const d = el("div", "cover");
+  const i = document.createElement("img"); i.loading = "lazy"; i.alt = "";
+  if (c.portada) i.src = c.portada;
+  else if (/^F\d\d$/.test(c.modulo)) { i.src = `img/glifos/MIAWS_glifo_${c.modulo}_negro.svg`; i.className = "glyph"; }
+  else { i.src = "img/MIAWS_isotipo_W_negro.svg"; i.className = "glyph"; }
+  d.append(i); return d;
+}
+function cardEl(c) {
+  const b = el("button", "card"); b.type = "button"; b.dataset.n = c.numero;
+  b.setAttribute("aria-label", "Abrir tarjeta: " + c.titulo);
+  b.append(coverEl(c), el("div", "t", c.titulo));
+  const ch = el("div", "chips");
+  const st = el("span", "chip"); const dot = el("i", "dot e" + (ESTADOS.indexOf(c.estado) + 1)); st.append(dot, c.estado); ch.append(st);
+  if (c.modulo !== "Transversal") ch.append(el("span", "chip", c.modulo));
+  if (SESIONES.includes(c.sesion)) ch.append(el("span", "chip prov", c.sesion));
+  if (c.tipo !== "Tarjeta") ch.append(el("span", "chip", c.tipo));
+  const n = c.pasos.reduce((a, p) => a + p.imgs.length, 0) + (c.portada ? 1 : 0);
+  if (c.pasos.length) ch.append(el("span", "attach", c.pasos.length + " pasos" + (n ? " · " + n + " imágenes" : "")));
+  b.append(ch); b.addEventListener("click", () => openCard(c.numero)); return b;
+}
+function renderBoard() {
+  const board = $("#board"); board.replaceChildren();
+  const q = norm(query);
+  const cards = DATA.cards.filter(c => !c.cerrada && (!q || norm([c.titulo, c.resumen, c.responsable, c.modulo].join(" ")).includes(q)));
+  $("#count").textContent = cards.length + " tarjetas";
+  groupsFor(group).forEach(g => {
+    const col = el("section", "col"); col.setAttribute("aria-label", g.title);
+    const h = el("header"); h.append(el("h2", null, g.title)); h.append(el("small", null, g.sub)); col.append(h);
+    const list = el("div", "cards"); const items = cards.filter(g.test);
+    items.forEach(c => list.append(cardEl(c)));
+    if (!items.length) { const e = el("div", "empty"); e.append("Sin tarjetas. "); const a = el("a", null, "Crear la primera"); a.href = NEW_URL; a.target = "_blank"; a.rel = "noopener"; e.append(a, "."); list.append(e); }
+    col.append(list); board.append(col);
+  });
+}
+function openCard(n, push = true) {
+  const c = DATA.cards.find(x => x.numero === +n); if (!c) return;
+  $("#dtitle").textContent = c.titulo; $("#dopen").href = c.url;
+  const body = $("#dbody"); body.replaceChildren();
+  if (c.portada) { const i = document.createElement("img"); i.src = c.portada; i.alt = "Portada de " + c.titulo; i.className = "big"; body.append(i); }
+  const meta = el("div", "meta");
+  [["Estado", c.estado], ["Módulo", c.modulo], ["Sesión", c.sesion], ["Responsable", c.responsable || "Por asignar"], ["Fecha", c.fecha || "Sin fecha"]].forEach(([k, v]) => {
+    const d = el("div"); d.append(el("span", "label", k), el("span", "v", v)); meta.append(d); });
+  body.append(meta);
+  if (c.resumen) body.append(el("p", null, c.resumen));
+  c.pasos.forEach(p => {
+    const s = el("div", "step"); s.append(el("h3", null, p.titulo)); if (p.texto) s.append(el("p", null, p.texto));
+    p.imgs.forEach(u => { const i = document.createElement("img"); i.src = u; i.alt = p.titulo; i.loading = "lazy"; s.append(i); });
+    body.append(s);
+  });
+  if (c.entregables.length) { const s = el("div", "step"); s.append(el("h3", null, "Entregables")); const u = el("ul", "ents"); c.entregables.forEach(x => u.append(el("li", null, x))); s.append(u); body.append(s); }
+  const f = el("div", "step"); f.append(el("p", "muted", `${c.comentarios} comentarios en GitHub. Para editar la tarjeta, ábrela en GitHub y pulsa los tres puntos, Edit.`)); body.append(f);
+  $("#drawer").classList.add("on"); $("#scrim").classList.add("on"); body.scrollTop = 0; $("#dclose").focus();
+  if (push) location.hash = "card/" + c.numero;
+}
+function closeCard() { $("#drawer").classList.remove("on"); $("#scrim").classList.remove("on"); if (location.hash.startsWith("#card/")) history.pushState(null, "", "#" + curTab); }
+/* pestanas */
+let curTab = "tablero";
+function setTab(t, push = true) {
+  curTab = t;
+  document.querySelectorAll("[role=tab]").forEach(b => b.setAttribute("aria-selected", b.id === "t-" + t));
+  document.querySelectorAll("[role=tabpanel]").forEach(p => p.classList.toggle("on", p.id === "p-" + t));
+  if (push) history.pushState(null, "", "#" + t);
+  try { localStorage.setItem("tec-tab", t); } catch (e) {}
+}
+document.querySelectorAll("[role=tab]").forEach(b => b.addEventListener("click", () => { closeCard(); setTab(b.id.slice(2)); }));
+document.querySelector("nav").addEventListener("keydown", e => {
+  const tabs = [...document.querySelectorAll("[role=tab]")], i = tabs.indexOf(document.activeElement);
+  if (i < 0) return; const j = e.key === "ArrowRight" ? (i + 1) % tabs.length : e.key === "ArrowLeft" ? (i - 1 + tabs.length) % tabs.length : -1;
+  if (j >= 0) { tabs[j].focus(); tabs[j].click(); e.preventDefault(); }
+});
+/* orden del dia */
+let sess = "S1";
+function renderOrden() {
+  const root = $("#orden"); root.replaceChildren();
+  root.append(el("div", "label", "Orden del día"), el("h2", null, "Qué pasa en cada sesión"), el("p", "muted", "Una tarjeta de tipo «Orden del día» por sesión. Las horas y los temas son plantilla hasta que se decida el programa."));
+  const bar = el("div", "sessbar");
+  SESIONES.forEach(s => { const b = el("button", null, s); b.type = "button"; b.setAttribute("aria-pressed", s === sess); b.addEventListener("click", () => { sess = s; renderOrden(); }); bar.append(b); });
+  root.append(bar);
+  const c = DATA.cards.find(x => x.tipo === "Orden del día" && x.sesion === sess && !x.cerrada);
+  if (!c) { const e = el("div", "empty"); e.append(`La sesión ${sess} aún no tiene orden del día. `); const a = el("a", null, "Crear la tarjeta"); a.href = NEW_URL; a.target = "_blank"; a.rel = "noopener"; e.append(a, " con tipo «Orden del día» y sesión " + sess + "."); root.append(e); return; }
+  const h = el("div"); h.append(el("h3", null, c.titulo)); if (c.resumen) h.append(el("p", "muted", c.resumen)); root.append(h);
+  const ol = el("ol", "tl");
+  c.pasos.forEach(p => {
+    const m = p.titulo.match(/^(\d{1,2}:\d{2})\s*[·\-]\s*(.*)$/); const li = el("li");
+    li.append(el("div", "hr", m ? m[1] : ""));
+    const d = el("div"); d.append(el("h3", null, m ? m[2] : p.titulo)); if (p.texto) d.append(el("p", null, p.texto));
+    p.imgs.forEach(u => { const i = document.createElement("img"); i.src = u; i.alt = ""; d.append(i); });
+    li.append(d); ol.append(li);
+  });
+  root.append(ol);
+  const open = el("p"); const b = el("button", "btn", "Abrir la ficha completa"); b.type = "button"; b.addEventListener("click", () => openCard(c.numero)); open.append(b); open.style.marginTop = "18px"; root.append(open);
+}
+function renderFechas() {
+  const root = $("#fechas"); root.replaceChildren();
+  root.append(el("div", "label", "Fechas clave"), el("h2", null, "Dos entregas en enero"), el("p", "muted", "Marcadas como provisionales hasta que el TEC las confirme."));
+  const g = el("div", "milestones");
+  const hs = DATA.cards.filter(c => c.tipo === "Hito" && !c.cerrada);
+  hs.forEach(c => {
+    const m = el("div", "ms"); m.append(el("div", "label", c.titulo.replace(/^Entrega\s*/i, "Entrega ")));
+    m.append(el("div", "when", (c.fecha || "").replace(/\s*\(provisional\)/i, "")));
+    if (isProv(c)) m.append(el("span", "chip prov", "Provisional"));
+    if (c.resumen) m.append(el("p", null, c.resumen));
+    if (c.entregables.length) { const u = el("ul"); c.entregables.forEach(x => u.append(el("li", null, x))); m.append(u); }
+    const b = el("button", "btn", "Abrir ficha"); b.type = "button"; b.addEventListener("click", () => openCard(c.numero)); m.append(b);
+    g.append(m);
+  });
+  if (!hs.length) g.append(el("div", "empty", "Aún no hay hitos."));
+  root.append(g);
+}
+function renderUso() {
+  const root = $("#uso"); root.replaceChildren();
+  root.append(el("div", "label", "Cómo se usa"), el("h2", null, "Tres gestos"));
+  const ol = el("ol");
+  [["Crear una tarjeta.", "Pulsa «Nueva tarjeta». Rellena tipo, módulo, sesión y estado, y arrastra la captura grande en «Portada». Pulsa Submit new issue."],
+   ["Adjuntar el paso a paso.", "En «Paso a paso», cada paso empieza con #### y su título. Debajo, el texto y las capturas, arrastradas o pegadas con Ctrl+V."],
+   ["Mover de columna.", "Abre la tarjeta en GitHub, pulsa Edit y cambia Estado, Sesión o Módulo. El tablero se actualiza solo en unos minutos."]]
+   .forEach(([b, t]) => { const li = el("li"); li.append(el("b", null, b + " "), t); ol.append(li); });
+  root.append(ol);
+  root.append(el("div", "label", "Para pegar en el grupo"));
+  root.append(el("div", "paste", "1. Nueva tarjeta: botón arriba a la derecha, rellenas el formulario y arrastras la portada.\n2. Paso a paso: cada paso con #### Título y debajo texto y capturas.\n3. Mover de columna: Edit en la tarjeta y cambias Estado o Sesión."));
+  root.append(el("p", "muted", "Hace falta cuenta de GitHub con acceso al repositorio. Las capturas que se suban a una tarjeta se ven en GitHub; para que aparezcan también en esta página, súbelas a la carpeta img/."));
+}
+/* arranque */
+function route(push) {
+  const h = location.hash.replace("#", "");
+  if (h.startsWith("card/")) { setTab(curTab, false); openCard(h.slice(5), false); return; }
+  $("#drawer").classList.remove("on"); $("#scrim").classList.remove("on");
+  if (["tablero", "orden", "fechas", "uso"].includes(h)) setTab(h, false);
+}
+async function load() {
+  $("#newcard").href = NEW_URL;
+  try {
+    const r = await fetch("data/cards.json", {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status); DATA = await r.json();
+    $("#stamp").textContent = "Datos del " + new Date(DATA.generado).toLocaleString("es-ES", {dateStyle: "short", timeStyle: "short"});
+  } catch (e) {
+    const d = el("div", "err", "No se han podido cargar las tarjetas (data/cards.json). Si abres el archivo directamente, sírvelo con «python3 -m http.server»."); document.querySelector("main").prepend(d); return;
+  }
+  renderBoard(); renderOrden(); renderFechas(); renderUso(); route();
+}
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  group = b.dataset.g; document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderBoard();
+  try { localStorage.setItem("tec-group", group); } catch (e) {} }));
+$("#q").addEventListener("input", e => { query = e.target.value; renderBoard(); });
+$("#dclose").addEventListener("click", closeCard); $("#scrim").addEventListener("click", closeCard);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#drawer").classList.contains("on")) closeCard(); });
+window.addEventListener("hashchange", () => route());
+$("#theme").addEventListener("click", () => { const d = document.documentElement; const n = d.dataset.theme === "dark" ? "light" : "dark"; d.dataset.theme = n; try { localStorage.setItem("tec-theme", n); } catch (e) {} });
+try { const q = new URLSearchParams(location.search).get("theme"); if (q) localStorage.setItem("tec-theme", q); const t = localStorage.getItem("tec-theme"); if (t) document.documentElement.dataset.theme = t; else if (matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+  const g = localStorage.getItem("tec-group"); if (g) { group = g; document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x.dataset.g === g)); }
+  const tb = localStorage.getItem("tec-tab"); if (tb && !location.hash) curTab = tb, setTab(tb, false); } catch (e) {}
+load();
+</script>
+</body>
+</html>
