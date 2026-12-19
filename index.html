@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>TEC × MIAWS · Tablero</title>
+<title>MIAWS × TEC · Tablero</title>
 <link rel="stylesheet" href="tokens.css">
 <style>
 /* Solo nombres de tokens.css. Ningun hex ni tamano de fuente fuera de aqui. */
@@ -13,13 +13,14 @@ html,body{height:100%;margin:0}
 body{background:var(--ui-bg);color:var(--ui-text);font:400 15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden}
 button{font:inherit;color:inherit;cursor:pointer}
 a{color:var(--ui-accent-text);text-underline-offset:3px}
-:focus-visible{outline:2px solid var(--magenta);outline-offset:2px}
-.label{font-weight:700;font-size:11px;letter-spacing:var(--track-label);text-transform:uppercase;color:var(--ui-label)}
+:focus-visible{outline:2px solid var(--ui-text);outline-offset:2px}
+.label{font-weight:700;font-size:12px;letter-spacing:var(--track-label);text-transform:uppercase;color:var(--ui-label)}
 .muted{color:var(--ui-text-muted)}
 /* cabecera fija */
 header{flex:none;display:flex;align-items:center;gap:16px;padding:12px clamp(12px,3vw,32px);border-bottom:1px solid var(--ui-hair);flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.brand img{height:22px;display:block}
+.brand img{height:20px;display:block}
+[data-theme=dark] .brand img.logo{filter:invert(1)}
 .brand h1{font-size:17px;font-weight:700;letter-spacing:-.01em;margin:0;white-space:nowrap}
 .brand small{font-weight:300;color:var(--ui-text-muted);font-size:13px}
 .spacer{flex:1}
@@ -58,7 +59,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 [data-theme=dark] .glyph{filter:invert(1)}
 .card .t{padding:10px 12px 4px;font-weight:700;font-size:14px;line-height:1.25}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px 12px;align-items:center}
-.chip{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--ui-hair);color:var(--ui-text-soft)}
+.chip{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--ui-hair);color:var(--ui-text-soft)}
 .chip.prov{border-style:dashed}
 .dot{width:8px;height:8px;display:inline-block;margin-right:5px;background:var(--ui-text-muted)}
 .dot.e1{background:var(--ui-text-muted)}.dot.e2{background:var(--layer-yellow)}.dot.e3{background:var(--data-positive)}.dot.e4{background:var(--ui-text)}
@@ -104,7 +105,9 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 @media (max-width:700px){
   .col{flex-basis:84%}
   .tl li{grid-template-columns:1fr;gap:2px}
-  .brand small{display:none}
+  .brand small,#stamp{display:none}
+  #drawer .dh{flex-wrap:wrap}
+  #drawer .dh h2{flex:1 0 100%;font-size:18px}
   nav button{padding:10px 12px 8px}
   nav button span{display:none}
 }
@@ -112,7 +115,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column}
 </head>
 <body>
 <header>
-  <div class="brand"><img src="img/MIAWS_isotipo_W_magenta.svg" alt="MIAWS"><h1>TEC × MIAWS <small>· Tablero del curso de enero</small></h1></div>
+  <div class="brand"><img class="logo" src="img/miaws_wordmark.svg" alt="MIAWS"><h1>× TEC <small>· Tablero del curso de enero</small></h1></div>
   <div class="spacer"></div>
   <span class="stamp" id="stamp"></span>
   <button class="btn" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
