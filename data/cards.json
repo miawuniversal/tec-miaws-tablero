@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T22:18:32Z",
+ "generado": "2026-12-19T22:18:44Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "cards": [
   {
@@ -256,6 +256,78 @@
    "cerrada": false,
    "comentarios": 0,
    "actualizada": "2026-12-19T22:18:27Z"
+  },
+  {
+   "numero": 11,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/11",
+   "titulo": "F06 AI Explorations",
+   "tipo": "Tarjeta",
+   "modulo": "F06",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Manuel Álvarez-Monteserín Lahoz",
+   "fecha": "",
+   "resumen": "Flujos de proyecto híbridos que integran medios analógicos, digitales y modelos generativos de IA como instrumento de exploración del espacio de diseño (collage, materialidad y atmósfera, entornos 3D inmersivos e interactivos como herramienta de decisión); construcción de una metodología de proyecto propia, manteniendo autoría y criterio. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:28Z"
+  },
+  {
+   "numero": 12,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/12",
+   "titulo": "F07 AI Documentation",
+   "tipo": "Tarjeta",
+   "modulo": "F07",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Antonio Canero Santiesteban",
+   "fecha": "",
+   "resumen": "La documentación como problema de datos: extracción de entidades del modelo de información, especificaciones automatizadas, verificación de cumplimiento normativo mediante recuperación aumentada (RAG), mediciones y consulta conversacional del modelo. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:29Z"
+  },
+  {
+   "numero": 13,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/13",
+   "titulo": "F08 AI Dataviz",
+   "tipo": "Tarjeta",
+   "modulo": "F08",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Iago Romero Ogando",
+   "fecha": "",
+   "resumen": "Los datos del proyecto como argumento de diseño: cruce de fuentes asistido por IA con verificación y trazabilidad; campos de simulación en su contexto; poblaciones de alternativas mediante embeddings y reducción de dimensionalidad; atlas interactivo del proyecto. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:31Z"
+  },
+  {
+   "numero": 14,
+   "url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/14",
+   "titulo": "F09 AI Integration",
+   "tipo": "Tarjeta",
+   "modulo": "F09",
+   "sesion": "Sin sesión",
+   "estado": "Por preparar",
+   "responsable": "Carlos Chacón Pérez",
+   "fecha": "",
+   "resumen": "Integración de flujos agénticos sobre una base de conocimiento personal (bases vectoriales, embeddings, espacio latente); crítica mediada por IA y evaluación cuantitativa; proyecto final defendido en sesión pública. Qué se cubre en el curso TEC: por decidir.",
+   "portada": null,
+   "pasos": [],
+   "entregables": [],
+   "cerrada": false,
+   "comentarios": 0,
+   "actualizada": "2026-12-19T22:18:32Z"
   }
  ]
 }
