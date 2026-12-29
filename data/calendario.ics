@@ -8,13 +8,193 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:tarjeta-3@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Entrega 1 · actividad más elaborada (provisional)
+DESCRIPTION:Primera entrega\, una actividad más elaborada. Fecha provisio
+ nal: se confirma con el TEC.\n\nhttps://miawuniversal.github.io/tec-miaws
+ -tablero/#tarjeta/3
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/3
+END:VEVENT
+BEGIN:VEVENT
 UID:tarjeta-4@tec-miaws-tablero
-DTSTAMP:20261219T235424Z
+DTSTAMP:20261229T130315Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:Entrega final (provisional)
-DESCRIPTION:Entrega final del curso. Fecha provisional: se confirma con el
-  TEC.\n\nhttps://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/4
+SUMMARY:Sesión 8 · Entrega final
+DESCRIPTION:Entrega final del curso.\n\nhttps://miawuniversal.github.io/te
+ c-miaws-tablero/#tarjeta/4
 URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/4
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-5@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270114T140000Z
+DTEND:20270114T153000Z
+SUMMARY:Sesión 2 · F00 + F01 · Essential Workflows + AI Setups
+DESCRIPTION:Mindset\, montaje del entorno de IA\, primeros agentes y flujo
+ s de trabajo\; funcionamiento y límites de los modelos de lenguaje\; sis
+ tema de conocimiento para la práctica profesional.\n\nhttps://miawuniver
+ sal.github.io/tec-miaws-tablero/#tarjeta/5
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/5
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-7@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270114T153000Z
+DTEND:20270114T170000Z
+SUMMARY:Sesión 2 · F02 AI Territory
+DESCRIPTION:Pipelines automatizados de análisis de sitio sobre datos púb
+ licos (Catastro\, IGN\, Copernicus\, OpenStreetMap) orquestados con IA\; 
+ informe interpretativo generado con modelos de lenguaje y verificado\; mo
+ delo 3D de contexto integrado en el entorno de diseño.\n\nhttps://miawun
+ iversal.github.io/tec-miaws-tablero/#tarjeta/7
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/7
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-8@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270115T140000Z
+DTEND:20270115T153000Z
+SUMMARY:Sesión 3 · F03 AI Modeling
+DESCRIPTION:Modelado y articulación de formas y espacios complejos con as
+ istencia de IA: modelado procedural\, fundamentos matemáticos de la geom
+ etría computacional y generación de variaciones en los subsistemas del 
+ proyecto mediante scripts generados por IA\; conexión de los modelos de 
+ IA con el entorno de modelado mediante protocolos como MCP\; captura del 
+ espacio real mediante renderizado neuronal (NeRF\, Gaussian Splatting) co
+ mo punto de partida del modelo.\n\nhttps://miawuniversal.github.io/tec-mi
+ aws-tablero/#tarjeta/8
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/8
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-9@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270115T153000Z
+DTEND:20270115T170000Z
+SUMMARY:Sesión 3 · F04 AI Design
+DESCRIPTION:Formulación del problema como sistema de reglas\; exploració
+ n del espacio de soluciones con métricas comparativas (clustering\, redu
+ cción de dimensionalidad\, frentes de Pareto\, optimización multiobjeti
+ vo)\; generación y depuración de sistemas asistida por IA\; validación
+  del sistema elegido frente a restricciones de producción.\n\nhttps://mi
+ awuniversal.github.io/tec-miaws-tablero/#tarjeta/9
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/9
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-10@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270118T140000Z
+DTEND:20270118T153000Z
+SUMMARY:Sesión 4 · F05 AI Simulation
+DESCRIPTION:Validación a dos fidelidades (motor validado frente a modelo 
+ sustituto) con el error cuantificado\, aplicada a la simulación ambienta
+ l\, bioclimática y estructural\; muestreo del espacio de diseño\, anál
+ isis de sensibilidad y optimización\; entrenamiento de un modelo sustitu
+ to con redes neuronales y límites de su uso\; evidencia de desempeño fr
+ ente a indicadores urbanos.\n\nhttps://miawuniversal.github.io/tec-miaws-
+ tablero/#tarjeta/10
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/10
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-11@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270118T153000Z
+DTEND:20270118T170000Z
+SUMMARY:Sesión 4 · F06 AI Explorations
+DESCRIPTION:Flujos de proyecto híbridos que integran medios analógicos\,
+  digitales y modelos generativos de IA como instrumento de exploración d
+ el espacio de diseño (collage\, materialidad y atmósfera\, entornos 3D 
+ inmersivos e interactivos como herramienta de decisión)\; construcción 
+ de una metodología de proyecto propia\, manteniendo autoría y criterio.
+ \n\nhttps://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/11
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/11
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-12@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270119T140000Z
+DTEND:20270119T153000Z
+SUMMARY:Sesión 5 · F07 AI Documentation
+DESCRIPTION:La documentación como problema de datos: extracción de entid
+ ades del modelo de información\, especificaciones automatizadas\, verifi
+ cación de cumplimiento normativo mediante recuperación aumentada (RAG)\
+ , mediciones y consulta conversacional del modelo.\n\nhttps://miawunivers
+ al.github.io/tec-miaws-tablero/#tarjeta/12
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/12
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-13@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270119T153000Z
+DTEND:20270119T170000Z
+SUMMARY:Sesión 5 · F08 AI Dataviz
+DESCRIPTION:Los datos del proyecto como argumento de diseño: cruce de fue
+ ntes asistido por IA con verificación y trazabilidad\; campos de simulac
+ ión en su contexto\; poblaciones de alternativas mediante embeddings y r
+ educción de dimensionalidad\; atlas interactivo del proyecto.\n\nhttps:/
+ /miawuniversal.github.io/tec-miaws-tablero/#tarjeta/13
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/13
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-14@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270120T140000Z
+DTEND:20270120T153000Z
+SUMMARY:Sesión 6 · F09 AI Integration
+DESCRIPTION:Integración de flujos agénticos sobre una base de conocimien
+ to personal (bases vectoriales\, embeddings\, espacio latente)\; crítica
+  mediada por IA y evaluación cuantitativa\; proyecto final defendido en 
+ sesión pública.\n\nhttps://miawuniversal.github.io/tec-miaws-tablero/#t
+ arjeta/14
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/14
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-20@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270113T140000Z
+DTEND:20270113T170000Z
+SUMMARY:Sesión 1 · Sesión 1 · Los nueve bloques de un vistazo
+DESCRIPTION:Presentación del curso y recorrido por los nueve bloques del 
+ programa MIAWS. Qué se puede hacer\, con qué herramientas y qué criter
+ io hay detrás de cada una.\n\nhttps://miawuniversal.github.io/tec-miaws-
+ tablero/#tarjeta/20
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/20
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-21@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270120T153000Z
+DTEND:20270120T170000Z
+SUMMARY:Sesión 6 · Proyectos construidos\, rehechos (1 de 2)
+DESCRIPTION:Proyectos reales de arquitectura revisados con las herramienta
+ s del curso. Primera de dos sesiones.\n\nhttps://miawuniversal.github.io/
+ tec-miaws-tablero/#tarjeta/21
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/21
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-22@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270121T140000Z
+DTEND:20270121T170000Z
+SUMMARY:Sesión 7 · Proyectos construidos\, rehechos (2 de 2)
+DESCRIPTION:Proyectos reales de arquitectura revisados con las herramienta
+ s del curso. Segunda de dos sesiones.\n\nhttps://miawuniversal.github.io/
+ tec-miaws-tablero/#tarjeta/22
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/22
+END:VEVENT
+BEGIN:VEVENT
+UID:tarjeta-23@tec-miaws-tablero
+DTSTAMP:20261229T130315Z
+DTSTART:20270122T140000Z
+DTEND:20270122T180000Z
+SUMMARY:Sesión 8 · Sesión 8 · Los participantes enseñan lo que han he
+ cho
+DESCRIPTION:Última sesión. Los participantes presentan los ejercicios de
+ l curso y reciben comentarios.\n\nhttps://miawuniversal.github.io/tec-mia
+ ws-tablero/#tarjeta/23
+URL:https://miawuniversal.github.io/tec-miaws-tablero/#tarjeta/23
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T23:54:24Z",
+ "generado": "2026-12-29T13:03:15Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "issues": [
   {
@@ -23,110 +23,110 @@
   {
    "number": 3,
    "title": "[Tarjeta] Entrega 1 · actividad más elaborada",
-   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nDespués del 15 de enero de 2027 (provisional)\n\n### Resumen\n\nPrimera entrega, una actividad más elaborada. Fecha provisional: se confirma con el TEC.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Por definir con el TEC\n\n",
+   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nDespués del 15 de enero de 2027 (provisional)\n\n### Inicio\n\n2027-01-19\n\n### Resumen\n\nPrimera entrega, una actividad más elaborada. Fecha provisional: se confirma con el TEC.\n\n### Entregables\n\n- Por definir con el TEC\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/3",
    "comments": 0,
-   "updated_at": "2026-12-19T23:53:32Z"
+   "updated_at": "2026-12-29T13:02:58Z"
   },
   {
    "number": 4,
    "title": "[Tarjeta] Entrega final",
-   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\n22 de enero de 2027 (provisional)\n\n### Inicio\n\n2027-01-22\n\n### Duración\n\n_No response_\n\n### Visible desde\n\n_No response_\n\n### Orden\n\n_No response_\n\n### Resumen\n\nEntrega final del curso. Fecha provisional: se confirma con el TEC.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n_No response_\n\n### Checklist\n\n_No response_\n\n### Adjuntos\n\n_No response_\n\n### Entregables\n\n- Por definir con el TEC\n\n",
+   "body": "### Tipo\n\nHito\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS8\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\n22 de enero de 2027\n\n### Inicio\n\n2027-01-22\n\n### Resumen\n\nEntrega final del curso.\n\n### Entregables\n\n- Por definir con el TEC\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/4",
    "comments": 0,
-   "updated_at": "2026-12-19T23:53:33Z"
+   "updated_at": "2026-12-29T13:02:59Z"
   },
   {
    "number": 5,
-   "title": "[Tarjeta] F00 Essential Workflows",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF00 Essential Workflows\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nManuel Montoro\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nMindset, montaje del entorno de IA y primeros agentes y flujos de trabajo. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F00_investigaciones.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "title": "F00 + F01 · Essential Workflows + AI Setups",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF00 + F01\n\n### Sesión\n\nS2\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n14 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-14 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nMindset, montaje del entorno de IA, primeros agentes y flujos de trabajo; funcionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F00_investigaciones.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Monta tu entorno y mete en él cinco documentos de un proyecto tuyo. Hazle tres preguntas y marca cuál contesta mal.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/5",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:22Z"
+   "updated_at": "2026-12-29T13:02:47Z"
   },
   {
    "number": 6,
    "title": "[Tarjeta] F01 Fundamentals · AI Setups",
    "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF01 Fundamentals · AI Setups\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nAntía Fernández\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nFuncionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional; adquisición, integración y verificación de datos heterogéneos; modelo semántico del proyecto (grafo de conocimiento) y pipelines reproducibles. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F01_edificio_3d_agentes.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
-   "state": "open",
+   "state": "closed",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/6",
-   "comments": 0,
-   "updated_at": "2026-12-19T22:28:24Z"
+   "comments": 1,
+   "updated_at": "2026-12-29T13:02:45Z"
   },
   {
    "number": 7,
    "title": "[Tarjeta] F02 AI Territory",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF02 AI Territory\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nMelanie Waidler\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nPipelines automatizados de análisis de sitio sobre datos públicos (Catastro, IGN, Copernicus, OpenStreetMap) orquestados con IA; informe interpretativo generado con modelos de lenguaje y verificado; modelo 3D de contexto integrado en el entorno de diseño. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F02_herramientas_territorio.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF02 AI Territory\n\n### Sesión\n\nS2\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n14 de enero de 2027, 16:30–18:00 Madrid\n\n### Inicio\n\n2027-01-14 16:30\n\n### Duración\n\n90\n\n### Resumen\n\nPipelines automatizados de análisis de sitio sobre datos públicos (Catastro, IGN, Copernicus, OpenStreetMap) orquestados con IA; informe interpretativo generado con modelos de lenguaje y verificado; modelo 3D de contexto integrado en el entorno de diseño.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F02_herramientas_territorio.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Saca del portal público que uses los datos del solar de un proyecto tuyo y escribe la ficha del sitio con la fuente de cada dato.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/7",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:26Z"
+   "updated_at": "2026-12-29T13:02:48Z"
   },
   {
    "number": 8,
    "title": "[Tarjeta] F03 AI Modeling",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF03 AI Modeling\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nFederico Luis del Blanco García\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nModelado y articulación de formas y espacios complejos con asistencia de IA: modelado procedural, fundamentos matemáticos de la geometría computacional y generación de variaciones en los subsistemas del proyecto mediante scripts generados por IA; conexión de los modelos de IA con el entorno de modelado mediante protocolos como MCP; captura del espacio real mediante renderizado neuronal (NeRF, Gaussian Splatting) como punto de partida del modelo. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F03_captura_nube.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF03 AI Modeling\n\n### Sesión\n\nS3\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n15 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-15 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nModelado y articulación de formas y espacios complejos con asistencia de IA: modelado procedural, fundamentos matemáticos de la geometría computacional y generación de variaciones en los subsistemas del proyecto mediante scripts generados por IA; conexión de los modelos de IA con el entorno de modelado mediante protocolos como MCP; captura del espacio real mediante renderizado neuronal (NeRF, Gaussian Splatting) como punto de partida del modelo.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F03_captura_nube.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Coge un subsistema de un proyecto tuyo y sácale tres variantes con un script. Anota lo que hubo que corregir a mano.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/8",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:28Z"
+   "updated_at": "2026-12-29T13:02:49Z"
   },
   {
    "number": 9,
    "title": "[Tarjeta] F04 AI Design",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF04 AI Design\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nFormulación del problema como sistema de reglas; exploración del espacio de soluciones con métricas comparativas (clustering, reducción de dimensionalidad, frentes de Pareto, optimización multiobjetivo); generación y depuración de sistemas asistida por IA; validación del sistema elegido frente a restricciones de producción. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F04_typology_bench.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF04 AI Design\n\n### Sesión\n\nS3\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n15 de enero de 2027, 16:30–18:00 Madrid\n\n### Inicio\n\n2027-01-15 16:30\n\n### Duración\n\n90\n\n### Resumen\n\nFormulación del problema como sistema de reglas; exploración del espacio de soluciones con métricas comparativas (clustering, reducción de dimensionalidad, frentes de Pareto, optimización multiobjetivo); generación y depuración de sistemas asistida por IA; validación del sistema elegido frente a restricciones de producción.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F04_typology_bench.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Escribe tu proyecto como un sistema de reglas y compara cuatro alternativas con dos métricas.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/9",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:29Z"
+   "updated_at": "2026-12-29T13:02:50Z"
   },
   {
    "number": 10,
    "title": "[Tarjeta] F05 AI Simulation",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF05 AI Simulation\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nJosé Ignacio Kempff Seleme\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nValidación a dos fidelidades (motor validado frente a modelo sustituto) con el error cuantificado, aplicada a la simulación ambiental, bioclimática y estructural; muestreo del espacio de diseño, análisis de sensibilidad y optimización; entrenamiento de un modelo sustituto con redes neuronales y límites de su uso; evidencia de desempeño frente a indicadores urbanos. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F05_puentes_termicos.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF05 AI Simulation\n\n### Sesión\n\nS4\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n18 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-18 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nValidación a dos fidelidades (motor validado frente a modelo sustituto) con el error cuantificado, aplicada a la simulación ambiental, bioclimática y estructural; muestreo del espacio de diseño, análisis de sensibilidad y optimización; entrenamiento de un modelo sustituto con redes neuronales y límites de su uso; evidencia de desempeño frente a indicadores urbanos.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F05_puentes_termicos.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Simula una variante por la vía rápida y por la fiable, y di cuánto se separan.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/10",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:31Z"
+   "updated_at": "2026-12-29T13:02:52Z"
   },
   {
    "number": 11,
    "title": "[Tarjeta] F06 AI Explorations",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF06 AI Explorations\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nManuel Álvarez-Monteserín Lahoz\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nFlujos de proyecto híbridos que integran medios analógicos, digitales y modelos generativos de IA como instrumento de exploración del espacio de diseño (collage, materialidad y atmósfera, entornos 3D inmersivos e interactivos como herramienta de decisión); construcción de una metodología de proyecto propia, manteniendo autoría y criterio. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F06_renders_foto.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF06 AI Explorations\n\n### Sesión\n\nS4\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n18 de enero de 2027, 16:30–18:00 Madrid\n\n### Inicio\n\n2027-01-18 16:30\n\n### Duración\n\n90\n\n### Resumen\n\nFlujos de proyecto híbridos que integran medios analógicos, digitales y modelos generativos de IA como instrumento de exploración del espacio de diseño (collage, materialidad y atmósfera, entornos 3D inmersivos e interactivos como herramienta de decisión); construcción de una metodología de proyecto propia, manteniendo autoría y criterio.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F06_renders_foto.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Explora la atmósfera de un espacio tuyo con imagen generativa partiendo de tu propio dibujo, y guarda el paso a paso.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/11",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:32Z"
+   "updated_at": "2026-12-29T13:02:53Z"
   },
   {
    "number": 12,
    "title": "[Tarjeta] F07 AI Documentation",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF07 AI Documentation\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nAntonio Canero Santiesteban\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nLa documentación como problema de datos: extracción de entidades del modelo de información, especificaciones automatizadas, verificación de cumplimiento normativo mediante recuperación aumentada (RAG), mediciones y consulta conversacional del modelo. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F07_swarm_normativa.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF07 AI Documentation\n\n### Sesión\n\nS5\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n19 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-19 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nLa documentación como problema de datos: extracción de entidades del modelo de información, especificaciones automatizadas, verificación de cumplimiento normativo mediante recuperación aumentada (RAG), mediciones y consulta conversacional del modelo.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F07_swarm_normativa.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Saca una medición o un listado de un modelo tuyo y comprueba a mano tres líneas.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/12",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:34Z"
+   "updated_at": "2026-12-29T13:02:54Z"
   },
   {
    "number": 13,
    "title": "[Tarjeta] F08 AI Dataviz",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF08 AI Dataviz\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nIago Romero Ogando\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nLos datos del proyecto como argumento de diseño: cruce de fuentes asistido por IA con verificación y trazabilidad; campos de simulación en su contexto; poblaciones de alternativas mediante embeddings y reducción de dimensionalidad; atlas interactivo del proyecto. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F08_mosaico_vistas.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF08 AI Dataviz\n\n### Sesión\n\nS5\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n19 de enero de 2027, 16:30–18:00 Madrid\n\n### Inicio\n\n2027-01-19 16:30\n\n### Duración\n\n90\n\n### Resumen\n\nLos datos del proyecto como argumento de diseño: cruce de fuentes asistido por IA con verificación y trazabilidad; campos de simulación en su contexto; poblaciones de alternativas mediante embeddings y reducción de dimensionalidad; atlas interactivo del proyecto.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F08_mosaico_vistas.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Haz una lámina que defienda una decisión del proyecto con datos, cada uno con su fuente.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/13",
    "comments": 0,
-   "updated_at": "2026-12-19T22:31:35Z"
+   "updated_at": "2026-12-29T13:02:55Z"
   },
   {
    "number": 14,
    "title": "[Tarjeta] F09 AI Integration",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF09 AI Integration\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nIntegración de flujos agénticos sobre una base de conocimiento personal (bases vectoriales, embeddings, espacio latente); crítica mediada por IA y evaluación cuantitativa; proyecto final defendido en sesión pública. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F09_planta_os.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF09 AI Integration\n\n### Sesión\n\nS6\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n20 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-20 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nIntegración de flujos agénticos sobre una base de conocimiento personal (bases vectoriales, embeddings, espacio latente); crítica mediada por IA y evaluación cuantitativa; proyecto final defendido en sesión pública.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F09_planta_os.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Deja montado un flujo que haga solo una tarea repetida de tu estudio.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/14",
    "comments": 0,
-   "updated_at": "2026-12-19T22:28:37Z"
+   "updated_at": "2026-12-29T13:02:56Z"
   },
   {
    "number": 15,
@@ -172,6 +172,42 @@
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/19",
    "comments": 0,
    "updated_at": "2026-12-19T23:36:22Z"
+  },
+  {
+   "number": 20,
+   "title": "[Tarjeta] Sesión 1 · Los nueve bloques de un vistazo",
+   "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez, Sergio del Castillo Tello\n\n### Fecha\n\n13 de enero de 2027, 15:00–18:00 Madrid\n\n### Inicio\n\n2027-01-13 15:00\n\n### Duración\n\n180\n\n### Resumen\n\nPresentación del curso y recorrido por los nueve bloques del programa MIAWS. Qué se puede hacer, con qué herramientas y qué criterio hay detrás de cada una.\n\n### Entregables\n\n- Visión general del programa\n- Entorno de trabajo listo para las sesiones siguientes\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/20",
+   "comments": 0,
+   "updated_at": "2026-12-29T13:03:00Z"
+  },
+  {
+   "number": 21,
+   "title": "[Tarjeta] Proyectos construidos, rehechos (1 de 2)",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nProyectos\n\n### Sesión\n\nS6\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez\n\n### Fecha\n\n20 de enero de 2027, 16:30–18:00 Madrid\n\n### Inicio\n\n2027-01-20 16:30\n\n### Duración\n\n90\n\n### Resumen\n\nProyectos reales de arquitectura revisados con las herramientas del curso. Primera de dos sesiones.\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/21",
+   "comments": 0,
+   "updated_at": "2026-12-29T13:03:02Z"
+  },
+  {
+   "number": 22,
+   "title": "[Tarjeta] Proyectos construidos, rehechos (2 de 2)",
+   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nProyectos\n\n### Sesión\n\nS7\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez\n\n### Fecha\n\n21 de enero de 2027, 15:00–18:00 Madrid\n\n### Inicio\n\n2027-01-21 15:00\n\n### Duración\n\n180\n\n### Resumen\n\nProyectos reales de arquitectura revisados con las herramientas del curso. Segunda de dos sesiones.\n\n### Entregables\n\n_No response_\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/22",
+   "comments": 0,
+   "updated_at": "2026-12-29T13:03:03Z"
+  },
+  {
+   "number": 23,
+   "title": "[Tarjeta] Sesión 8 · Los participantes enseñan lo que han hecho",
+   "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS8\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez, Sergio del Castillo Tello\n\n### Fecha\n\n22 de enero de 2027, 15:00–19:00 Madrid\n\n### Inicio\n\n2027-01-22 15:00\n\n### Duración\n\n240\n\n### Resumen\n\nÚltima sesión. Los participantes presentan los ejercicios del curso y reciben comentarios.\n\n### Entregables\n\n- Presentación de cada participante\n- Comentarios del equipo docente\n",
+   "state": "open",
+   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/23",
+   "comments": 0,
+   "updated_at": "2026-12-29T13:03:04Z"
   }
  ]
 }
