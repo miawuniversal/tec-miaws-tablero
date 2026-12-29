@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:03:30Z",
+ "generado": "2026-12-29T13:09:19Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "issues": [
   {
@@ -40,12 +40,12 @@
   },
   {
    "number": 5,
-   "title": "F00 + F01 · Essential Workflows + AI Setups",
+   "title": "F00 + F01 · Essential Workflows + Fundamentals · AI Setups",
    "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF00 + F01\n\n### Sesión\n\nS2\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor confirmar\n\n### Fecha\n\n14 de enero de 2027, 15:00–16:30 Madrid\n\n### Inicio\n\n2027-01-14 15:00\n\n### Duración\n\n90\n\n### Resumen\n\nMindset, montaje del entorno de IA, primeros agentes y flujos de trabajo; funcionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F00_investigaciones.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n- Monta tu entorno y mete en él cinco documentos de un proyecto tuyo. Hazle tres preguntas y marca cuál contesta mal.\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/5",
    "comments": 0,
-   "updated_at": "2026-12-29T13:02:47Z"
+   "updated_at": "2026-12-29T13:09:10Z"
   },
   {
    "number": 6,
@@ -175,12 +175,12 @@
   },
   {
    "number": 20,
-   "title": "[Tarjeta] Sesión 1 · Los nueve bloques de un vistazo",
+   "title": "[Tarjeta] Sesión 1 · Los bloques de un vistazo",
    "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez, Sergio del Castillo Tello\n\n### Fecha\n\n13 de enero de 2027, 15:00–18:00 Madrid\n\n### Inicio\n\n2027-01-13 15:00\n\n### Duración\n\n180\n\n### Resumen\n\nPresentación del curso y recorrido por los nueve bloques del programa MIAWS. Qué se puede hacer, con qué herramientas y qué criterio hay detrás de cada una.\n\n### Entregables\n\n- Visión general del programa\n- Entorno de trabajo listo para las sesiones siguientes\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/20",
    "comments": 0,
-   "updated_at": "2026-12-29T13:03:00Z"
+   "updated_at": "2026-12-29T13:09:08Z"
   },
   {
    "number": 21,
