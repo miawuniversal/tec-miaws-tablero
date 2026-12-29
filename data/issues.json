@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:09:19Z",
+ "generado": "2026-12-29T13:09:32Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "issues": [
   {
@@ -176,11 +176,11 @@
   {
    "number": 20,
    "title": "[Tarjeta] Sesión 1 · Los bloques de un vistazo",
-   "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez, Sergio del Castillo Tello\n\n### Fecha\n\n13 de enero de 2027, 15:00–18:00 Madrid\n\n### Inicio\n\n2027-01-13 15:00\n\n### Duración\n\n180\n\n### Resumen\n\nPresentación del curso y recorrido por los nueve bloques del programa MIAWS. Qué se puede hacer, con qué herramientas y qué criterio hay detrás de cada una.\n\n### Entregables\n\n- Visión general del programa\n- Entorno de trabajo listo para las sesiones siguientes\n",
+   "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nCarlos Chacón Pérez, Sergio del Castillo Tello\n\n### Fecha\n\n13 de enero de 2027, 15:00–18:00 Madrid\n\n### Inicio\n\n2027-01-13 15:00\n\n### Duración\n\n180\n\n### Resumen\n\nPresentación del curso y recorrido por los bloques del programa MIAWS. Qué se puede hacer, con qué herramientas y qué criterio hay detrás de cada una.\n\n### Entregables\n\n- Visión general del programa\n- Entorno de trabajo listo para las sesiones siguientes\n",
    "state": "open",
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/20",
    "comments": 0,
-   "updated_at": "2026-12-29T13:09:08Z"
+   "updated_at": "2026-12-29T13:09:21Z"
   },
   {
    "number": 21,
