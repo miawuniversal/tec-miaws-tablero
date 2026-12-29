@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T13:09:52Z",
+ "generado": "2026-12-29T13:10:10Z",
  "repo": "miawuniversal/tec-miaws-tablero",
  "issues": [
   {
@@ -10,15 +10,6 @@
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/1",
    "comments": 0,
    "updated_at": "2026-12-19T22:31:37Z"
-  },
-  {
-   "number": 2,
-   "title": "[Tarjeta] Orden del día · Sesión 1 (plantilla)",
-   "body": "### Tipo\n\nOrden del día\n\n### Módulo\n\nTransversal\n\n### Sesión\n\nS1\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nPor asignar\n\n### Fecha\n\nPor confirmar (provisional)\n\n### Resumen\n\nPlantilla para rellenar. Sin contenido del curso TEC hasta que se decida el programa: duplica esta tarjeta para cada sesión.\n\n### Portada\n\n_No response_\n\n### Paso a paso\n\n#### 00:00 · Bienvenida y objetivo de la sesión\nQué se va a ver y qué se llevan al terminar. Una frase.\n\n#### 00:00 · Demostración en vivo\nLa herramienta o el flujo del día, con su paso a paso. Adjunta aquí las capturas.\n\n#### 00:00 · Ejercicio guiado\nQué hacen los estudiantes y cuánto tiempo tienen.\n\n#### 00:00 · Cierre y entregable\nQué entregan, cuándo y a quién.\n\n#### 00:00 · Hablar de MIAWS\nUn minuto sobre el programa. Datos solo del Source of Truth.\n\n\n### Entregables\n\n- Entregable de la sesión (por definir)\n",
-   "state": "closed",
-   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/2",
-   "comments": 0,
-   "updated_at": "2026-12-19T23:36:24Z"
   },
   {
    "number": 3,
@@ -46,15 +37,6 @@
    "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/5",
    "comments": 0,
    "updated_at": "2026-12-29T13:09:10Z"
-  },
-  {
-   "number": 6,
-   "title": "[Tarjeta] F01 Fundamentals · AI Setups",
-   "body": "### Tipo\n\nTarjeta\n\n### Módulo\n\nF01 Fundamentals · AI Setups\n\n### Sesión\n\nSin sesión\n\n### Estado\n\nPor preparar\n\n### Responsable\n\nAntía Fernández\n\n### Fecha\n\n_No response_\n\n### Resumen\n\nFuncionamiento y límites de los modelos de lenguaje; sistema de conocimiento para la práctica profesional; adquisición, integración y verificación de datos heterogéneos; modelo semántico del proyecto (grafo de conocimiento) y pipelines reproducibles. Qué se cubre en el curso TEC: por decidir.\n\n### Portada\n\n![](https://github.com/miawuniversal/tec-miaws-tablero/blob/main/img/portada_F01_edificio_3d_agentes.jpg?raw=true)\n\n### Paso a paso\n\n_No response_\n\n### Entregables\n\n_No response_\n\n",
-   "state": "closed",
-   "html_url": "https://github.com/miawuniversal/tec-miaws-tablero/issues/6",
-   "comments": 1,
-   "updated_at": "2026-12-29T13:02:45Z"
   },
   {
    "number": 7,

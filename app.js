@@ -76,7 +76,7 @@ function enMexico(s) {
   return new Intl.DateTimeFormat("es-ES", { timeZone: ZONA2, weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(utcDe(s)));
 }
 const finDe = c => { const f = fd(c.inicio); if (!f || f.min == null) return ""; const m = f.min + (c.dur || 60); return p2(Math.floor(m / 60) % 24) + ":" + p2(m % 60); };
-const iniciales = s => /^(por|sin) asignar/i.test((s || "").trim()) ? "" : (s || "").split(/[\/,]/)[0].trim().split(/\s+/).filter(w => w.length > 2 || /^[A-ZÁÉÍÓÚ]/.test(w)).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+const iniciales = s => /^(por|sin) (asignar|confirmar)/i.test((s || "").trim()) ? "" : (s || "").split(/[\/,]/)[0].trim().split(/\s+/).filter(w => w.length > 2 || /^[A-ZÁÉÍÓÚ]/.test(w)).slice(0, 2).map(w => w[0]).join("").toUpperCase();
 const esImagen = u => /\.(jpe?g|png|gif|webp|avif|svg)(\?|$)/i.test(u) || /user-attachments\/assets|^data:image/.test(u);
 function src(u) {
   if (!u) return "";

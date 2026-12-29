@@ -18,7 +18,7 @@ while i < len(raw):                       # --paginate puede devolver varias lis
     if i >= len(raw): break
     obj, i = dec.raw_decode(raw, i); issues += obj if isinstance(obj, list) else [obj]
 issues = [{k: it[k] for k in ("number", "title", "body", "state", "html_url", "comments", "updated_at")}
-          for it in issues if "pull_request" not in it]
+          for it in issues if "pull_request" not in it and it.get("state") == "open"]
 issues.sort(key=lambda it: it["number"])
 ahora = datetime.datetime.now(datetime.timezone.utc)
 (ROOT / "data").mkdir(exist_ok=True)
